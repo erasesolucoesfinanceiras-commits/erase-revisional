@@ -2837,3 +2837,4 @@
 {"quando":"2026-11-28T18:56:57.913Z","data":"2026-11-28","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-consorcio-seguros"],"resposta":""}
 {"quando":"2026-11-28T21:29:19.871Z","data":"2026-11-28","evento":"revisao_guia","resultado":"sem_mudanca","slug":"taxa-nominal-x-taxa-efetiva-entenda-a-diferenca"}
 {"quando":"2026-11-28T21:29:19.871Z","data":"2026-11-28","evento":"uso_gemini","pedidos":1,"ok":1,"por_status":{}}
+{"quando":"2026-11-28T22:52:52.707Z","data":"2026-11-28","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
