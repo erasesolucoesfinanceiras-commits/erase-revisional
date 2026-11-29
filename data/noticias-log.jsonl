@@ -2838,3 +2838,4 @@
 {"quando":"2026-11-28T21:29:19.871Z","data":"2026-11-28","evento":"revisao_guia","resultado":"sem_mudanca","slug":"taxa-nominal-x-taxa-efetiva-entenda-a-diferenca"}
 {"quando":"2026-11-28T21:29:19.871Z","data":"2026-11-28","evento":"uso_gemini","pedidos":1,"ok":1,"por_status":{}}
 {"quando":"2026-11-28T22:52:52.707Z","data":"2026-11-28","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
+{"quando":"2026-11-29T00:45:41.347Z","data":"2026-11-28","evento":"verificacao","origem":"verificacao-diaria","acao":"tudo_certo","motivo":"último artigo 2026-11-27 (1 dia(s)), na capa do site"}
