@@ -1,5 +1,34 @@
 [
   {
+    "slug": "cmn-e-banco-central-anunciam-novas-regras-para-rotativo-e-credito",
+    "categoria": "economia",
+    "titulo": "CMN e Banco Central anunciam novas regras para rotativo e crédito",
+    "resumo": "Pacote estabelece redução gradual do limite do cartão de crédito para usuários recorrentes do rotativo a partir de julho de 2027 e restringe novos empréstimos sem garantia.",
+    "data": "2026-11-29",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
+        "data": "2026-11-29"
+      },
+      {
+        "nome": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/11/27/alvo-do-governo-e-do-banco-central-uso-do-cartao-de-credito-rotativo-se-aproxima-de-r-400-bilhoes-em-2026-e-bate-recorde.ghtml",
+        "data": "2026-11-27"
+      }
+    ],
+    "corpo": "<p>O Conselho Monetário Nacional (CMN) e o Banco Central (BC) definiram um conjunto de normas voltado à contenção do superendividamento das famílias no Brasil. As medidas abrangem a redução gradual dos limites do cartão de crédito para clientes que recorrem de forma frequente ao rotativo, restrições para a concessão de novas linhas de crédito sem garantia a pessoas inadimplentes e critérios mais rígidos para a formalização e transferência de contratos financeiros.</p><h2>Regras para a redução de limite no cartão</h2><p>Segundo as diretrizes divulgadas pelo CMN e pela autoridade monetária, as instituições financeiras terão a obrigação de diminuir gradualmente o limite do cartão de crédito dos consumidores que, em um intervalo de seis meses, deixarem de quitar o valor total de três ou mais faturas, em meses distintos, entrando no crédito rotativo. Essa determinação passará a vigorar a partir de julho de 2027.</p><p>A diminuição dos limites deverá atender a critérios próprios fixados pelos bancos e previstos em contrato, cabendo à instituição notificar o cliente previamente. A avaliação de risco não ficará restrita aos contratos mantidos em um único banco, devendo considerar a totalidade dos cartões e dos débitos do cidadão registrados em todo o sistema financeiro.</p><p>O processo de corte do limite poderá ser suspenso caso o titular regularize sua condição financeira sob duas condições previstas na regulamentação:</p><ul><li>Pagamento integral de seis faturas consecutivas;</li><li>Quitação total do montante devido no crédito rotativo.</li></ul><p>De acordo com dados do Banco Central, o volume de contratações no rotativo atingiu R$ 387 bilhões nos primeiros dez meses de 2026, superando os R$ 333 bilhões registrados em igual período do ano anterior. Em outubro, a taxa média cobrada nessa linha chegou a 446% ao ano, enquanto a inadimplência no início do ano registrava 63,5%. Estimativas do BC indicam que até 20 milhões de pessoas poderão ter os limites reduzidos com a nova regra.</p><h2>Restrições para empréstimos sem garantia</h2><p>Além da modalidade do rotativo, o pacote aprovado pelo conselho impõe barreiras à liberação de novos empréstimos sem garantia para clientes que apresentem situação financeira frágil. A regra veta o aumento da exposição de risco para consumidores que estejam com parcelas em atraso há 90 dias ou mais em operações desprovidas de garantias, ou que demonstrem incapacidade manifesta de pagamento.</p><p>Apesar dessa proibição, a regulamentação mantém autorizadas operações específicas de crédito que contam com contrapartidas ou regras próprias de proteção, tais como:</p><ul><li>Linhas de crédito com garantias reais suficientes;</li><li>Empréstimos na modalidade consignada;</li><li>Crédito em modalidades especiais com taxas reduzidas estabelecidas em lei;</li><li>Financiamentos vinculados a processos de recuperação judicial ou extrajudicial;</li><li>Procedimentos de renegociação, portabilidade ou substituição de dívidas por condições financeiras mais vantajosas.</li></ul><h2>Formalização de contratos e transferência de dívidas</h2><p>O pacote normativo também traz determinações para coibir contratações indevidas. Embora o contato comercial e a oferta de crédito continuem autorizados por telefone ou por aplicativos de troca de mensagens, a conclusão e a assinatura formal dos contratos terão de ocorrer exclusivamente por meio de canais oficiais das instituições, a exemplo de internet banking, aplicativos bancários próprios ou agências físicas autorizadas. As entidades financeiras deverão obrigatoriamente validar a identidade do tomador e arquivar a comprovação de seu consentimento.</p><p>Adicionalmente, foram introduzidas garantias para operações em que a carteira de crédito seja negociada com fundos de investimento, securitizadoras ou outros agentes externos ao Sistema Financeiro Nacional, assegurando a manutenção dos direitos contratuais do devedor.</p><h2>O que observar na prática de financiamentos</h2><p>Para quem possui ou pretende contratar financiamentos com garantia real, como o de veículos, as novas normas do CMN e do Banco Central mantêm essa modalidade permitida mesmo em cenários de maior restrição cadastral, já que o bem financiado serve de lastro à operação. No entanto, como a verificação de limites e de inadimplência considerará o histórico integrado em todo o sistema financeiro, atrasos acumulados em faturas de cartão ou em linhas de crédito pessoal tendem a ser monitorados com mais rigor pelas instituições na composição do perfil de risco do consumidor.</p>",
+    "foto_busca": "credit card debt",
+    "tipo": "noticia",
+    "foto": {
+      "id": 1778,
+      "autor": "PublicDomainPictures",
+      "autorUrl": "https://pixabay.com/users/PublicDomainPictures-14/",
+      "pagina": "https://pixabay.com/photos/account-bank-business-buy-card-1778/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "volkswagen-anuncia-motor-1-5-hibrido-flex-nacional-com-aporte-de-r-16-bi",
     "categoria": "mercado",
     "titulo": "Volkswagen anuncia motor 1.5 híbrido flex nacional com aporte de R$ 16 bi",

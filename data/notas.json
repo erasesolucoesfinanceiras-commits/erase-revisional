@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-11-29-santander-e-bradesco-avaliam-operar-no-m",
+    "data": "2026-11-29",
+    "categoria": "imoveis",
+    "titulo": "Santander e Bradesco avaliam operar no Minha Casa, Minha Vida",
+    "texto": "Após movimentações no mercado de crédito imobiliário, Santander e Bradesco confirmaram que avaliam passar a operar no programa habitacional Minha Casa, Minha Vida. As duas instituições financeiras informaram que ainda estudam a medida e não definiram o modelo de atuação nem as condições das operações.",
+    "fontes": [
+      {
+        "nome": "Extra",
+        "url": "https://extra.globo.com/economia/noticia/2026/11/itau-passa-a-financiar-imoveis-usados-do-minha-casa-minha-vida-veja-para-qual-faixa-de-renda.ghtml",
+        "data": "2026-11-26"
+      },
+      {
+        "nome": "Valor Investe",
+        "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/11/27/itau-detalha-regras-do-minha-casa-minha-vida-veja-como-pedir.ghtml",
+        "data": "2026-11-27"
+      }
+    ],
+    "foto": {
+      "id": 1836070,
+      "autor": "Pexels",
+      "autorUrl": "https://pixabay.com/users/Pexels-2286921/",
+      "pagina": "https://pixabay.com/photos/house-architecture-front-yard-1836070/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-11-28-seguro-prestamista-embutido-exige-atenca",
     "data": "2026-11-28",
     "categoria": "consorcio-seguros",

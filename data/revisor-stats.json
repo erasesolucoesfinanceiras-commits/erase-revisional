@@ -628,12 +628,18 @@
  },
  "2026-11-29": {
   "artigo": {
-   "aprovados": 0,
+   "aprovados": 1,
    "reprovados": 1,
    "sem_novidade": 2,
    "criterios": {
     "fatos": 1
    }
+  },
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 0,
+   "sem_novidade": 2,
+   "criterios": {}
   }
  }
 }
