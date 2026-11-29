@@ -625,5 +625,15 @@
    "sem_novidade": 2,
    "criterios": {}
   }
+ },
+ "2026-11-29": {
+  "artigo": {
+   "aprovados": 0,
+   "reprovados": 1,
+   "sem_novidade": 2,
+   "criterios": {
+    "fatos": 1
+   }
+  }
  }
 }
