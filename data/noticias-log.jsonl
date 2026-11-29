@@ -2886,3 +2886,5 @@
 {"quando":"2026-11-29T21:56:39.376Z","data":"2026-11-29","evento":"revisao_guia","resultado":"sem_fontes","slug":"cet-custo-efetivo-total-o-que-entra-na-conta","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-11-29T21:56:39.376Z","data":"2026-11-29","evento":"uso_gemini","pedidos":24,"ok":10,"por_status":{"429":7,"503":7}}
 {"quando":"2026-11-29T21:57:15.288Z","data":"2026-11-29","evento":"indexnow","resultado":"enviado","status":200,"enviadas":6,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/noticias/cmn-e-banco-central-anunciam-novas-regras-para-rotativo-e-credito","https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/artigos","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-imoveis","https://revisional.eraseconsulta.com.br/categoria-economia"],"resposta":""}
+{"quando":"2026-11-29T23:16:39.756Z","data":"2026-11-29","evento":"revisao_guia","resultado":"sem_mudanca","slug":"cet-custo-efetivo-total-o-que-entra-na-conta"}
+{"quando":"2026-11-29T23:16:39.756Z","data":"2026-11-29","evento":"uso_gemini","pedidos":1,"ok":1,"por_status":{}}
