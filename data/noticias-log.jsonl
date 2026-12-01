@@ -2889,3 +2889,32 @@
 {"quando":"2026-11-29T23:16:39.756Z","data":"2026-11-29","evento":"revisao_guia","resultado":"sem_mudanca","slug":"cet-custo-efetivo-total-o-que-entra-na-conta"}
 {"quando":"2026-11-29T23:16:39.756Z","data":"2026-11-29","evento":"uso_gemini","pedidos":1,"ok":1,"por_status":{}}
 {"quando":"2026-11-30T01:30:16.722Z","data":"2026-11-29","evento":"verificacao","origem":"verificacao-diaria","acao":"tudo_certo","motivo":"último artigo 2026-11-29 (0 dia(s)), na capa do site"}
+{"quando":"2026-11-30T23:55:28.812Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-11-30T23:55:40.369Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-11-30T23:58:36.561Z","data":"2026-11-30","evento":"pulado","tipo":"nota","tema":"imoveis","motivo":"sem novidade real: Os fatos sobre a atuação dos bancos privados no Minha Casa Minha Vida já foram publicados nos últimos 15 dias e não há outro fato com ao menos duas fontes válidas."}
+{"quando":"2026-11-30T23:58:36.562Z","data":"2026-11-30","evento":"tema_trocado","tipo":"nota","de":"imoveis","para":"consorcio-seguros","motivo":"fontes insuficientes ou sem novidade real","ultimos_motivos":["sem novidade real: Os fatos sobre a atuação dos bancos privados no Minha Casa Minha Vida já foram publicados nos últimos 15 dias e não há outro fato com ao menos duas fontes válidas."]}
+{"quando":"2026-11-30T23:59:10.999Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-11-30T23:59:29.903Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-01T00:00:16.254Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-01T00:00:23.365Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:00:37.396Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-01T00:01:20.440Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-01T00:01:36.730Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:01:53.741Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-01T00:03:15.393Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-01T00:06:27.608Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:06:44.961Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-01T00:07:29.420Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-01T00:07:43.099Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:07:53.246Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":429,"acao":"espera_e_repete","espera_s":70}
+{"quando":"2026-12-01T00:09:05.716Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-01T00:10:26.864Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:10:36.871Z","data":"2026-11-30","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
+{"quando":"2026-12-01T00:14:51.127Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:15:01.314Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":429,"acao":"espera_e_repete","espera_s":70}
+{"quando":"2026-12-01T00:16:20.108Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-01T00:16:24.329Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-01T00:16:34.466Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":429,"acao":"espera_e_repete","espera_s":70}
+{"quando":"2026-12-01T00:17:44.673Z","data":"2026-11-30","evento":"gemini","modelo":"gemini-3.7-flash","status":429,"acao":"proximo_modelo","motivo":"cota por minuto ainda esgotada após esperas"}
+{"quando":"2026-12-01T00:17:56.349Z","data":"2026-11-30","evento":"revisao_guia","resultado":"sem_mudanca","slug":"portabilidade-de-credito-quando-vale-a-pena"}
+{"quando":"2026-12-01T00:17:56.349Z","data":"2026-11-30","evento":"uso_gemini","pedidos":28,"ok":4,"por_status":{"429":4,"503":20}}
