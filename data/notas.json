@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-01-divida-publica-chega-a-83-7-do-pib-em-ou",
+    "data": "2026-12-01",
+    "categoria": "financeiro",
+    "titulo": "Dívida pública chega a 83,7% do PIB em outubro, aponta Banco Central",
+    "texto": "De acordo com dados do Banco Central, a Dívida Bruta do Governo Geral atingiu R$ 11,3 trilhões em outubro de 2026, o equivalente a 83,7% do PIB. A elevação foi impulsionada pelos juros nominais e pelo câmbio, embora o setor público consolidado tenha tido superávit primário de R$ 49,1 bilhões no mês.",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/setor-publico-tem-superavit-primario-de-r-491-bilhoes-em-outubro",
+        "data": "2026-11-30"
+      },
+      {
+        "nome": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
+        "data": "2026-11-30"
+      }
+    ],
+    "foto": {
+      "id": 3581950,
+      "autor": "congerdesign",
+      "autorUrl": "https://pixabay.com/users/congerdesign-509903/",
+      "pagina": "https://pixabay.com/photos/vw-beetle-auto-volkswagen-oldtimer-3581950/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-11-29-santander-e-bradesco-avaliam-operar-no-m",
     "data": "2026-11-29",
     "categoria": "imoveis",

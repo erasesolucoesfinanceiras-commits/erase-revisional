@@ -1,5 +1,34 @@
 [
   {
+    "slug": "aneel-regulamenta-ecr-e-estabelece-regras-para-beneficios-da-geracao-distribuida",
+    "categoria": "energia-solar",
+    "titulo": "ANEEL regulamenta ECR e estabelece regras para benefícios da geração distribuída em 2027",
+    "resumo": "A ANEEL publicou a Resolução Normativa nº 1.176/2026, definindo a aplicação do Encargo Complementar de Recursos na conta de energia a partir de 2027.",
+    "data": "2026-12-01",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/aneel-ecr-reduzir-beneficios-geracao-distribuida/",
+        "data": "2026-11-24"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/aneel-aprova-nova-regra-que-pode-reduzir-descontos-da-energia-solar-a-partir-de-2027-ctl01/",
+        "data": "2026-11-25"
+      }
+    ],
+    "corpo": "<p>A Agência Nacional de Energia Elétrica (ANEEL) publicou a Resolução Normativa nº 1.176/2026, que define como as distribuidoras de energia deverão aplicar o Encargo Complementar de Recursos (ECR) no faturamento da conta de luz. A nova norma traz regras que poderão alterar a concessão de subsídios e benefícios tarifários para consumidores que utilizam sistemas de geração distribuída no Brasil a partir do ano de 2027.</p><p>A medida foi aprovada pela diretoria da ANEEL em 17 de novembro de 2026, após a análise das contribuições recebidas durante a Consulta Pública nº 28/2026, e teve sua publicação oficial realizada em 23 de novembro de 2026. A regulamentação detalha o funcionamento operacional dos limites estabelecidos pela legislação do setor elétrico.</p><h2>O que é o Encargo Complementar de Recursos (ECR)</h2><p>O ECR foi criado originalmente pela Lei nº 15.269/2025 com o objetivo de conter o crescimento de determinadas despesas custeadas pela Conta de Desenvolvimento Energético (CDE). A CDE é um fundo setorial financiado principalmente pelas tarifas de energia, responsável por arcar com subsídios e políticas públicas do setor elétrico nacional.</p><p>Com o novo mecanismo, quando o volume de despesas associado a uma categoria específica de subsídio ultrapassar o limite fixado em lei, a quantia excedente passará a ser coberta pelos próprios beneficiários daquela modalidade. Na prática, o encargo não se traduz necessariamente em uma cobrança de valor fixo para todos os consumidores, mas sim em uma redução no benefício tarifário recebido na fatura.</p><h2>Quem poderá ser atingido na geração distribuída</h2><p>Conforme estabelece a Resolução Normativa nº 1.176/2026, a incidência do encargo está prevista para os benefícios de consumidores enquadrados nas categorias GD II e GD III, que estão sujeitas às regras de transição da geração distribuída. Já para a modalidade GD I, que reúne projetos enquadrados no regramento anterior de compensação, a aplicação do ECR está prevista somente para unidades consumidoras atendidas por distribuidoras cujo mercado anual seja inferior a 700 GWh por ano.</p><p>O alcance do encargo sobre a economia da unidade consumidora dependerá da categoria do enquadramento, do fator que for homologado pela agência e da origem dos recursos que custeiam o incentivo tarifário.</p><h2>Estimativas de impacto e exemplo de cálculo do encargo</h2><p>O percentual definitivo a ser aplicado a partir de 2027 ainda dependerá da definição do orçamento da CDE e do detalhamento da metodologia de cálculo por parte da ANEEL. No entanto, segundo a agência reguladora, uma estimativa preliminar indica a possibilidade de uma redução potencial de 52,4% sobre o benefício que estiver sujeito ao encargo.</p><p>O encargo incide diretamente sobre o valor do benefício tarifário custeado pela CDE. Em um cenário hipotético apresentado pela regulamentação, caso um consumidor possua um benefício de R$ 100 sujeito ao encargo e o fator aprovado pela agência seja de 20%, o valor recebido efetivamente será de R$ 80. Os R$ 20 restantes corresponderão ao valor do ECR.</p><h2>Prazos para adaptação das distribuidoras e mudanças na conta</h2><p>As distribuidoras de energia elétrica terão o período de janeiro a junho de 2027 para adaptar seus sistemas de faturamento. Durante este intervalo de transição, a aplicação do encargo poderá ocorrer por meio da redução do percentual de desconto concedido, devendo vir acompanhada de mensagem explicativa na fatura sobre o ECR.</p><p>Após o encerramento do prazo de adaptação, a conta de luz deverá apresentar informações detalhadas para que o consumidor identifique o benefício bruto, o fator aplicado e o montante do encargo. As distribuidoras também deverão disponibilizar a memória de cálculo e o histórico dos fatores em seus canais digitais individualizados.</p><h2>O que observar na prática ao planejar um financiamento</h2><p>Na prática, consumidores que pretendem instalar um sistema fotovoltaico ou que já possuem parcelas de financiamento atreladas à economia mensal da conta de luz podem observar de perto as definições da ANEEL sobre o percentual final do encargo. Como a alteração nos descontos tarifários a partir de 2027 pode influenciar o valor líquido compensado na fatura, a estimativa do tempo de retorno financeiro e do fluxo de caixa necessário para quitar as parcelas do crédito pode sofrer variações.</p>",
+    "foto_busca": "solar panel rooftop electricity",
+    "tipo": "noticia",
+    "foto": {
+      "id": 4824604,
+      "autor": "Solarimo",
+      "autorUrl": "https://pixabay.com/users/Solarimo-15097051/",
+      "pagina": "https://pixabay.com/photos/solar-solar-energy-solar-power-4824604/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "cmn-e-banco-central-anunciam-novas-regras-para-rotativo-e-credito",
     "categoria": "economia",
     "titulo": "CMN e Banco Central anunciam novas regras para rotativo e crédito",
