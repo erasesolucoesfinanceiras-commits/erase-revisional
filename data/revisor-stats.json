@@ -666,9 +666,9 @@
  },
  "2026-12-02": {
   "nota": {
-   "aprovados": 0,
+   "aprovados": 1,
    "reprovados": 2,
-   "sem_novidade": 3,
+   "sem_novidade": 5,
    "criterios": {
     "fontes": 2
    }

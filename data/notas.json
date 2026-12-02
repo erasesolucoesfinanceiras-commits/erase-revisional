@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-02-lula-deve-vetar-trechos-da-mp-de-renegoc",
+    "data": "2026-12-02",
+    "categoria": "credito-rural",
+    "titulo": "Lula deve vetar trechos da MP de renegociação de dívidas rurais",
+    "texto": "O presidente Luiz Inácio Lula da Silva deve vetar pontos da Medida Provisória 1.376/2026, incluindo o trecho que permite a renegociação de débitos privados de produtores fora do crédito rural, como dívidas com revendas de insumos e cooperativas.",
+    "fontes": [
+      {
+        "nome": "Globo Rural",
+        "url": "https://globorural.globo.com/credito-e-investimento/noticia/2026/12/lula-deve-vetar-trechos-de-mp-1376-como-o-que-permite-renegociar-fora-do-credito-rural.ghtml",
+        "data": "2026-12-01"
+      },
+      {
+        "nome": "portaldoagronegocio",
+        "url": "https://www.portaldoagronegocio.com.br/gestao-rural/analise-de-mercado/noticias/safra-recorde-e-caixa-apertado-juros-custos-e-endividamento-pressionam-produtores-rurais-no-brasil",
+        "data": "2026-11-30"
+      }
+    ],
+    "foto": {
+      "id": 385681,
+      "autor": "12019",
+      "autorUrl": "https://pixabay.com/users/12019-12019/",
+      "pagina": "https://pixabay.com/photos/tractor-rural-farm-countryside-385681/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-01-divida-publica-chega-a-83-7-do-pib-em-ou",
     "data": "2026-12-01",
     "categoria": "financeiro",
