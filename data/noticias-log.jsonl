@@ -2990,3 +2990,37 @@
 {"quando":"2026-12-02T08:44:46.772Z","data":"2026-12-02","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
 {"quando":"2026-12-02T08:44:47.653Z","data":"2026-12-02","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 1 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-02T08:44:47.653Z","data":"2026-12-02","evento":"uso_gemini","pedidos":20,"ok":3,"por_status":{"503":17}}
+{"quando":"2026-12-02T12:03:07.021Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:03:18.812Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T12:04:03.084Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T12:04:07.951Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:04:18.069Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":429,"acao":"espera_e_repete","espera_s":70}
+{"quando":"2026-12-02T12:05:28.249Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":429,"acao":"proximo_modelo","motivo":"cota por minuto ainda esgotada após esperas"}
+{"quando":"2026-12-02T12:05:44.807Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:06:27.365Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T12:07:16.446Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T12:08:39.461Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:09:19.913Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T12:10:10.203Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T12:10:10.253Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-2.5-flash","status":404,"acao":"proximo_modelo","motivo":"modelo indisponível ou recusado"}
+{"quando":"2026-12-02T12:10:17.903Z","data":"2026-12-02","evento":"avaliacao","tipo":"nota","tema":"consorcio-seguros","tentativa":1,"aprovado":false,"criterios_reprovados":["fontes"]}
+{"quando":"2026-12-02T12:10:17.903Z","data":"2026-12-02","evento":"reprovado","tipo":"nota","tema":"consorcio-seguros","tentativa":1,"titulo":"Projeto proíbe venda casada no crédito rural","motivos":["só fontes regionais/pequenas: é preciso ao menos um órgão oficial ou grande veículo (regionais só como complemento)"],"revisao":{}}
+{"quando":"2026-12-02T12:10:24.294Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":429,"acao":"espera_e_repete","espera_s":70}
+{"quando":"2026-12-02T12:11:34.400Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":429,"acao":"espera_e_repete","espera_s":70}
+{"quando":"2026-12-02T12:12:44.568Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":429,"acao":"proximo_modelo","motivo":"cota por minuto ainda esgotada após esperas"}
+{"quando":"2026-12-02T12:12:58.602Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:13:12.480Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T12:14:40.100Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T12:14:44.237Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:15:20.155Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T12:16:03.039Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T12:16:07.826Z","data":"2026-12-02","evento":"avaliacao","tipo":"nota","tema":"consorcio-seguros","tentativa":2,"aprovado":false,"criterios_reprovados":["fontes"]}
+{"quando":"2026-12-02T12:16:07.827Z","data":"2026-12-02","evento":"reprovado","tipo":"nota","tema":"consorcio-seguros","tentativa":2,"titulo":"Projeto proíbe venda casada no crédito rural","motivos":["só fontes regionais/pequenas: é preciso ao menos um órgão oficial ou grande veículo (regionais só como complemento)"],"revisao":{}}
+{"quando":"2026-12-02T12:16:07.827Z","data":"2026-12-02","evento":"tema_trocado","tipo":"nota","de":"consorcio-seguros","para":"credito-pessoal","motivo":"revisor reprovou em todas as tentativas","ultimos_motivos":["só fontes regionais/pequenas: é preciso ao menos um órgão oficial ou grande veículo (regionais só como complemento)"]}
+{"quando":"2026-12-02T12:16:22.080Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:16:46.528Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T12:17:48.953Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.6-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T12:17:51.050Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.5-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T12:18:01.056Z","data":"2026-12-02","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
+{"quando":"2026-12-02T12:18:02.560Z","data":"2026-12-02","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 1 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-02T12:18:02.560Z","data":"2026-12-02","evento":"uso_gemini","pedidos":28,"ok":2,"por_status":{"404":1,"429":5,"503":20}}
