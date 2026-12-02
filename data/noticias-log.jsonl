@@ -2964,3 +2964,29 @@
 {"quando":"2026-12-01T07:48:28.202Z","data":"2026-12-01","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 1 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-01T07:48:28.203Z","data":"2026-12-01","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
 {"quando":"2026-12-01T09:02:32.403Z","data":"2026-12-01","evento":"verificacao","origem":"verificacao-diaria","acao":"tudo_certo","motivo":"último artigo 2026-12-01 (0 dia(s)), na capa do site"}
+{"quando":"2026-12-02T08:29:47.949Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:30:02.789Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T08:30:48.801Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T08:30:52.974Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:31:35.788Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T08:32:18.231Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T08:32:40.953Z","data":"2026-12-02","evento":"pulado","tipo":"nota","tema":"consorcio-seguros","motivo":"sem novidade real: Não há duas fontes sobre o mesmo fato recente disponíveis no conjunto de dados."}
+{"quando":"2026-12-02T08:32:40.954Z","data":"2026-12-02","evento":"tema_trocado","tipo":"nota","de":"consorcio-seguros","para":"credito-pessoal","motivo":"fontes insuficientes ou sem novidade real","ultimos_motivos":["sem novidade real: Não há duas fontes sobre o mesmo fato recente disponíveis no conjunto de dados."]}
+{"quando":"2026-12-02T08:32:53.654Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:35:17.386Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T08:35:59.854Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T08:36:06.051Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:36:47.295Z","data":"2026-12-02","evento":"pulado","tipo":"nota","tema":"credito-pessoal","motivo":"sem novidade real: O assunto com múltiplas fontes sobre o rotativo já foi publicado recentemente e as demais notícias contam com apenas uma fonte disponível."}
+{"quando":"2026-12-02T08:36:47.296Z","data":"2026-12-02","evento":"tema_trocado","tipo":"nota","de":"credito-pessoal","para":"credito-rural","motivo":"fontes insuficientes ou sem novidade real","ultimos_motivos":["sem novidade real: O assunto com múltiplas fontes sobre o rotativo já foi publicado recentemente e as demais notícias contam com apenas uma fonte disponível."]}
+{"quando":"2026-12-02T08:37:46.250Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:37:59.374Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T08:38:40.474Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T08:38:49.745Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:39:03.763Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"espera_e_repete","espera_s":40}
+{"quando":"2026-12-02T08:43:08.157Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.7-flash","status":503,"acao":"proximo_modelo","motivo":"erro temporário persistiu"}
+{"quando":"2026-12-02T08:44:24.587Z","data":"2026-12-02","evento":"pulado","tipo":"nota","tema":"credito-rural","motivo":"sem novidade real: Não há pelo menos duas fontes de veículos diferentes abordando o mesmo fato recente sobre crédito rural."}
+{"quando":"2026-12-02T08:44:24.588Z","data":"2026-12-02","evento":"tema_trocado","tipo":"nota","de":"credito-rural","para":"empresas-mei","motivo":"fontes insuficientes ou sem novidade real","ultimos_motivos":["sem novidade real: Não há pelo menos duas fontes de veículos diferentes abordando o mesmo fato recente sobre crédito rural."]}
+{"quando":"2026-12-02T08:44:36.766Z","data":"2026-12-02","evento":"gemini","modelo":"gemini-3.8-flash","status":503,"acao":"espera_e_repete","espera_s":10}
+{"quando":"2026-12-02T08:44:46.772Z","data":"2026-12-02","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
+{"quando":"2026-12-02T08:44:47.653Z","data":"2026-12-02","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 1 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-02T08:44:47.653Z","data":"2026-12-02","evento":"uso_gemini","pedidos":20,"ok":3,"por_status":{"503":17}}
