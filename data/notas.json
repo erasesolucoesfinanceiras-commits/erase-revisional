@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-03-aneel-adia-decisao-sobre-a-proposta-da-t",
+    "data": "2026-12-03",
+    "categoria": "energia-solar",
+    "titulo": "Aneel adia decisão sobre a proposta da Tarifa Hora Certa",
+    "texto": "A diretora da Aneel Ludimila Lima da Silva retirou de pauta a análise da Tarifa Hora Certa, modelo que prevê cobrança diferenciada de energia elétrica por horário. A proposta prevê enquadramento gradual a partir de abril de 2028 para clientes de baixa tensão com consumo acima de 500 kWh mensais, mas agentes do setor pediram alterações no cronograma e nas regras.",
+    "fontes": [
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/brasil/noticia/2026/12/01/aneel-adia-deciso-sobre-cobrana-de-energia-com-preos-diferentes-ao-longo-do-dia.ghtml",
+        "data": "2026-12-01"
+      },
+      {
+        "nome": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/victor-ximenes/nova-tarifa-pode-elevar-conta-de-comercios-com-energia-solar-em-mais-de-r-500-1.3809404",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-lula-deve-vetar-trechos-da-mp-de-renegoc",
     "data": "2026-12-02",
     "categoria": "credito-rural",
