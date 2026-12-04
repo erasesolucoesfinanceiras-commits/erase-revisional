@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-04-suspeitos-de-aplicar-golpe-de-emprestimo",
+    "data": "2026-12-04",
+    "categoria": "credito-pessoal",
+    "titulo": "Suspeitos de aplicar golpe de empréstimo de R$ 22 mil são presos no DF",
+    "texto": "Três pessoas foram presas em flagrante em Taguatinga (DF) suspeitas de fraudar a contratação de um empréstimo bancário de cerca de R$ 22 mil. Conforme apurado pela polícia, o grupo obteve dados e senhas da vítima sob o pretexto de prestar ajuda e realizou transferências não autorizadas de aproximadamente R$ 20 mil via Pix.",
+    "fontes": [
+      {
+        "nome": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7548395-trio-e-preso-apos-golpe-de-emprestimo-bancario-em-taguatinga.html",
+        "data": "2026-12-03"
+      },
+      {
+        "nome": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/brasilia/trio-e-preso-suspeito-de-aplicar-golpe-de-emprestimo-de-r-22-mil-em-taguatinga/",
+        "data": "2026-12-03"
+      }
+    ],
+    "foto": {
+      "id": 1080074,
+      "autor": "TechPhotoGal",
+      "autorUrl": "https://pixabay.com/users/TechPhotoGal-1739491/",
+      "pagina": "https://pixabay.com/photos/credit-card-money-cash-credit-card-1080074/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-03-aneel-adia-decisao-sobre-a-proposta-da-t",
     "data": "2026-12-03",
     "categoria": "energia-solar",
