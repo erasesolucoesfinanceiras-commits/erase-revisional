@@ -3166,3 +3166,5 @@
 {"quando":"2026-12-04T19:53:16.296Z","data":"2026-12-04","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-credito-pessoal"],"resposta":""}
 {"quando":"2026-12-04T21:43:51.037Z","data":"2026-12-04","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 1 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-04T21:43:51.037Z","data":"2026-12-04","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
+{"quando":"2026-12-04T23:58:55.531Z","data":"2026-12-04","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-04T23:58:55.531Z","data":"2026-12-04","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
