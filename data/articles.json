@@ -1,5 +1,34 @@
 [
   {
+    "slug": "vendas-de-veiculos-novos-crescem-12-45-no-ano-e-somam-5-2-milhoes-diz-fenabrave",
+    "categoria": "mercado",
+    "titulo": "Vendas de veículos novos crescem 12,45% no ano e somam 5,2 milhões, diz Fenabrave",
+    "resumo": "Emplacamentos nacionais acumulam segundo melhor resultado desde 2011, puxados por automóveis e motos, enquanto Fenabrave mantém estimativa de expansão anual de 12,8%.",
+    "data": "2026-12-05",
+    "fontes": [
+      {
+        "nome": "portaln10",
+        "url": "https://portaln10.com.br/automoveis/eletrificados-emplacamentos-veiculos-leves-brasil-novembro-2026-358792/",
+        "data": "2026-12-04"
+      },
+      {
+        "nome": "Poder360",
+        "url": "https://www.poder360.com.br/poder-economia/vendas-de-veiculos-novos-crescem-1245-no-ano-no-brasil/",
+        "data": "2026-12-04"
+      }
+    ],
+    "corpo": "<p>O mercado brasileiro de veículos novos alcançou 5.208.542 emplacamentos no acumulado de janeiro a novembro de 2026, o que representa um crescimento de 12,45% em comparação com o mesmo intervalo de 2025. Os dados foram divulgados pela Federação Nacional da Distribuição de Veículos Automotores (Fenabrave) e apontam para o segundo melhor desempenho do setor para o período desde o ano de 2011.</p><p>De acordo com o levantamento da entidade, automóveis e motocicletas permaneceram como os principais motores do crescimento dos licenciamentos no país ao longo dos onze primeiros meses do ano, mantendo o fluxo de entregas em patamar elevado.</p><h2>Desempenho de novembro e projeções para o encerramento do ano</h2><p>No mês de novembro de 2026, os registros no setor automotivo somaram 485.966 unidades. O volume representa um avanço de 10,8% em relação ao registrado em novembro de 2025, além de registrar uma leve retração de 0,64% na comparação direta com outubro de 2026. Com essa movimentação, o período registrou o terceiro melhor mês de novembro de toda a série histórica do levantamento.</p><p>A Fenabrave manteve sua projeção de encerrar 2026 com uma expansão consolidada de 12,8% em seus principais segmentos acompanhados, o que deve totalizar 5.590.896 emplacamentos. O percentual esperado supera as estimativas calculadas no começo e no meio do ano, quando a entidade projetava aumentos de 6,1% em janeiro e de 8,6% em julho.</p><p>Segundo declarou Arcelio Junior, presidente da Fenabrave, os resultados verificados em novembro sinalizam que o mercado mantém um ritmo sólido de licenciamentos nesta reta final, o que reforça a concretização das previsões para a maior parte dos segmentos e para o setor de forma geral.</p><h2>Comportamento setorial e oscilação em veículos pesados</h2><p>Enquanto os segmentos de automóveis e motos registraram aceleração, o segmento de veículos pesados percorreu uma trajetória distinta no mercado nacional. Após períodos pontuais de recuperação em meses anteriores, o grupamento voltou a apresentar queda relevante após o encerramento do Programa Move Brasil, sustentando uma retração no balanço acumulado do ano.</p><p>Em paralelo, a composição geral de emplacamentos de veículos leves passou por alterações no decorrer de 2026. No recorte que reúne automóveis e comerciais leves, os modelos eletrificados somaram 559.170 unidades de janeiro a novembro, o que equivale a uma participação de 20,92% no segmento. Em igual intervalo de 2025, essa fatia era de 10,75%. Apenas em novembro de 2026, foram 64.072 unidades registradas nesses dois segmentos, alcançando uma participação de 24,37% no mês.</p><p>No cômputo mais abrangente de veículos eletrificados acompanhados pela entidade — englobando modelos híbridos e totalmente elétricos —, foram 591.649 unidades licenciadas entre janeiro e novembro de 2026, um crescimento de 132,9% frente aos onze primeiros meses do ano anterior. Arcelio Junior observou que um em cada cinco automóveis e comerciais leves emplacados no acumulado até novembro pertenceu à categoria de modelos eletrificados, impulsionado pela diversificação de marcas, tecnologias e faixas de valores disponíveis aos consumidores.</p><h2>O que observar ao financiar um veículo</h2><p>Para o consumidor que planeja adquirir um veículo por meio de crédito automotivo diante do aquecimento nas vendas, é prudente realizar uma leitura atenta das condições contratuais antes da assinatura. Vale conferir detalhadamente o Custo Efetivo Total (CET), a incidência de tarifas administrativas operacionais, as taxas de juros aplicadas e se existem produtos agregados de contratação facultativa embutidos nas parcelas, como apólices de seguros. No caso de frotas ou veículos com tecnologias específicas, a verificação prévia dos custos de manutenção e da desvalorização média de mercado pode auxiliar no equilíbrio do orçamento familiar.</p>",
+    "foto_busca": "car dealership showroom",
+    "tipo": "noticia",
+    "foto": {
+      "id": 3100637,
+      "autor": "Ralphs_Fotos",
+      "autorUrl": "https://pixabay.com/users/Ralphs_Fotos-1767157/",
+      "pagina": "https://pixabay.com/photos/autohandel-autokaufmann-car-sales-3100637/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "inadimplencia-das-familias-no-credito-livre-atinge-8-2-em-outubro-revela-bc",
     "categoria": "financeiro",
     "titulo": "Inadimplência das famílias no crédito livre atinge 8,2% em outubro, revela BC",

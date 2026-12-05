@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-05-instalacao-de-energia-solar-deve-recuar",
+    "data": "2026-12-05",
+    "categoria": "energia-solar",
+    "titulo": "Instalação de energia solar deve recuar 34% em 2027, projeta ABSOLAR",
+    "texto": "A instalação de novos sistemas solares no Brasil deve encolher 34% em 2027 na comparação com 2026, segundo projeção da ABSOLAR. A entidade prevê a adição de 6,9 GW de potência no próximo ano, contra 10,4 GW em 2026, enquanto os investimentos devem cair de R$ 46,2 bilhões para R$ 30,7 bilhões. No segmento de geração distribuída, o avanço do custo do crédito e a cobrança gradual do Fio B figuram entre os principais entraves.",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/mercado-solar-brasileiro-2027-absolar/",
+        "data": "2026-12-03"
+      },
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/empresas/noticia/2026/12/03/instalacao-de-novos-projetos-solares-deve-cair-34percent-em-2027-aponta-absolar.ghtml",
+        "data": "2026-12-03"
+      }
+    ],
+    "foto": {
+      "id": 6239403,
+      "autor": "Caniceus",
+      "autorUrl": "https://pixabay.com/users/Caniceus-15612619/",
+      "pagina": "https://pixabay.com/photos/photovoltaic-solar-energy-6239403/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-04-suspeitos-de-aplicar-golpe-de-emprestimo",
     "data": "2026-12-04",
     "categoria": "credito-pessoal",
