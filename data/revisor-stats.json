@@ -718,7 +718,7 @@
   "nota": {
    "aprovados": 0,
    "reprovados": 1,
-   "sem_novidade": 5,
+   "sem_novidade": 9,
    "criterios": {
     "fatos": 1
    }
