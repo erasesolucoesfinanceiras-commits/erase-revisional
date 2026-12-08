@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-08-copom-deve-manter-juros-em-13-75",
+    "data": "2026-12-08",
+    "categoria": "economia",
+    "titulo": "Copom deve manter juros em 13,75%",
+    "texto": "A expectativa do mercado é que o Copom mantenha a taxa Selic em 13,75% ao ano. Para quem busca crédito ou financiamento, patamares elevados de juros encarecem o custo total das operações e tornam o acesso a novos empréstimos mais restrito.",
+    "fontes": [
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/financas/intraday/post/2026/12/copom-deve-manter-selic-em-1375-e-cortes-em-2027-dependerao-de-ajustes-na-politica-fiscal.ghtml",
+        "data": "2026-12-07"
+      },
+      {
+        "nome": "Notícias R7",
+        "url": "https://noticias.r7.com/economia/copom-decide-ultima-taxa-de-juros-do-ano-sob-pressao-por-equilibrio-fiscal-08122026/",
+        "data": "2026-12-07"
+      }
+    ],
+    "foto": {
+      "id": 18554,
+      "autor": "PublicDomainPictures",
+      "autorUrl": "https://pixabay.com/users/PublicDomainPictures-14/",
+      "pagina": "https://pixabay.com/photos/money-coins-stack-wealth-finance-18554/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-05-instalacao-de-energia-solar-deve-recuar",
     "data": "2026-12-05",
     "categoria": "energia-solar",
