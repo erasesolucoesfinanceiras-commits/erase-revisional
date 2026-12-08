@@ -723,5 +723,19 @@
     "fatos": 1
    }
   }
+ },
+ "2026-12-07": {
+  "artigo": {
+   "aprovados": 1,
+   "reprovados": 0,
+   "sem_novidade": 0,
+   "criterios": {}
+  },
+  "nota": {
+   "aprovados": 0,
+   "reprovados": 0,
+   "sem_novidade": 4,
+   "criterios": {}
+  }
  }
 }

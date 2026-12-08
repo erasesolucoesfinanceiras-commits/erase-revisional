@@ -1,5 +1,34 @@
 [
   {
+    "slug": "banco-central-prepara-novas-regras-de-seguranca-e-recursos-para-o-pix-em-2027",
+    "categoria": "financeiro",
+    "titulo": "Banco Central prepara novas regras de segurança e recursos para o Pix em 2027",
+    "resumo": "Novas medidas apresentadas no Fórum Pix incluem indicador antifraude em tempo real, filtros para mensagens e aprimoramento do Pix Automático para 2027.",
+    "data": "2026-12-07",
+    "fontes": [
+      {
+        "nome": "Notícias R7",
+        "url": "https://noticias.r7.com/economia/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027-veja-quais-28112026/",
+        "data": "2026-11-27"
+      },
+      {
+        "nome": "Extra",
+        "url": "https://extra.globo.com/economia/noticia/2026/11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027.ghtml",
+        "data": "2026-11-27"
+      }
+    ],
+    "corpo": "<p>O Banco Central do Brasil prepara um conjunto de aprimoramentos técnicos e novos mecanismos de segurança para o Pix com previsão de implantação ao longo de 2027. As diretrizes foram apresentadas durante a 29ª Reunião Plenária do Fórum Pix, encontro que reuniu representantes do setor financeiro e da sociedade civil para analisar o balanço das iniciativas executadas em 2026 e alinhar as prioridades da autoridade monetária para os próximos anos.</p><p>A agenda de modernização do sistema de pagamentos instantâneos abrange o combate ao envio de conteúdos ofensivos por meio das transferências, a criação de ferramentas preditivas de fraude em tempo real, o aperfeiçoamento da modalidade de pagamentos recorrentes e novas alternativas para a recuperação de valores transferidos incorretamente.</p><h2>Indicador de probabilidade de fraude em tempo real</h2><p>Um dos eixos centrais previstos para 2027 é a evolução dos recursos de combate a golpes financeiros. O Banco Central planeja desenvolver um indicador de probabilidade de fraude que será calculado de forma instantânea para cada transação efetuada na rede. Essa métrica será transmitida diretamente às instituições financeiras e de pagamento participantes.</p><p>Com essa informação disponível antes da liquidação da transferência, bancos e instituições de pagamento terão subsídios objetivos para decidir se aprovam ou rejeitam a movimentação de forma preventiva. A iniciativa tem o propósito de conter fraudes antes da efetiva saída dos recursos. Além dessa funcionalidade, a autoridade monetária prevê a definição de critérios mínimos para a execução de bloqueios preventivos, a ampliação dos instrumentos de fiscalização sobre os participantes por meio de medidas cautelares e uma atuação mais direta na gestão cadastral das chaves Pix.</p><h2>Regulamentação e controle de mensagens em transferências</h2><p>Outra prioridade informada na plenária envolve a normatização dos campos de texto associados às transações. O recurso que autoriza a inclusão de mensagens descritivas passou a ser utilizado também para a transmissão de conteúdos com ameaças, ofensas e coerções. Para restringir essa prática, o Banco Central anunciou que criará diretrizes normativas e respostas técnicas nos aplicativos bancários.</p><p>O pacote voltado a essa frente abrangerá a veiculação de campanhas institucionais educativas para conscientizar os usuários sobre o uso adequado do campo de texto. Paralelamente, os sistemas de internet banking e aplicativos móveis deverão contar com recursos para mascarar termos e mensagens avaliadas como inapropriadas. Caberá ao próprio titular da conta definir a opção de manter ativa a ferramenta de mascaramento em sua interface de acesso.</p><h2>Aprimoramento do Pix Automático e mecanismos de devolução</h2><p>Na frente operacional, o Banco Central planeja o aprimoramento estrutural do Pix Automático. Criado para viabilizar pagamentos periódicos sem a exigência de autorização a cada movimentação individual, esse formato terá melhorias destinadas a elevar o índice de sucesso das liquidações e incentivar novos formatos comerciais entre fornecedores e contratantes. A ferramenta busca atender pessoas físicas e jurídicas na cobrança de assinaturas, mensalidades e encargos regulares.</p><p>Além da automação de débitos, a autarquia também prevê o lançamento de um mecanismo simplificado para a recuperação de valores remetidos por engano pelo próprio usuário pagador. O formato exato de operação desse canal e o calendário oficial de disponibilidade ainda dependem de detalhamento futuro por parte do órgão regulador.</p><h2>O que observar na prática</h2><p>Para quem realiza transações recorrentes e administra compromissos financeiros regulares, a introdução das ferramentas do Pix Automático tende a simplificar o agendamento de parcelas periódicas, exigindo atenção ao acompanhamento dos extratos para monitorar eventuais inconsistências. Do mesmo modo, a implementação de índices de risco em tempo real e de critérios mais rigorosos de bloqueio preventivo demandará que o consumidor redobre o cuidado ao conferir os dados dos recebedores antes da confirmação de cada envio, diminuindo chances de rejeição de operações normais por suspeitas cadastrais.</p>",
+    "foto_busca": "mobile payment security",
+    "tipo": "noticia",
+    "foto": {
+      "id": 171422,
+      "autor": "angelic",
+      "autorUrl": "https://pixabay.com/users/angelic-47376/",
+      "pagina": "https://pixabay.com/photos/car-vehicle-vintage-car-white-car-171422/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "vendas-de-veiculos-novos-crescem-12-45-no-ano-e-somam-5-2-milhoes-diz-fenabrave",
     "categoria": "mercado",
     "titulo": "Vendas de veículos novos crescem 12,45% no ano e somam 5,2 milhões, diz Fenabrave",
