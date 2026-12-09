@@ -1,5 +1,34 @@
 [
   {
+    "slug": "aneel-define-prazo-ate-junho-de-2027-para-regularizar-sistemas-de-geracao-propri",
+    "categoria": "energia-solar",
+    "titulo": "Aneel define prazo até junho de 2027 para regularizar sistemas de geração própria",
+    "resumo": "A Aneel aprovou regra de transição que dá até 30 de junho de 2027 para regularizar ampliações não autorizadas de energia solar sem a perda integral dos benefícios tarifários.",
+    "data": "2026-12-09",
+    "fontes": [
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/brasil/noticia/2026/12/08/aneel-d-at-30-de-junho-para-consumidor-regularizar-sistemas-de-gerao-prpria-de-energia.ghtml",
+        "data": "2026-12-08"
+      },
+      {
+        "nome": "megawhat",
+        "url": "https://megawhat.uol.com.br/regulacao/consumidor-com-gato-solar-tera-ate-junho-de-2027-para-regularizar-instalacao/",
+        "data": "2026-12-08"
+      }
+    ],
+    "corpo": "<p>A Agência Nacional de Energia Elétrica (Aneel) aprovou, por unanimidade, em reunião da diretoria colegiada realizada em 8 de dezembro de 2026, uma regra de transição voltada a consumidores que ampliaram seus sistemas de geração distribuída sem autorização prévia da distribuidora local. Os titulares dessas unidades terão até o dia 30 de junho de 2027 para regularizar a situação das instalações e preservar parte dos incentivos tarifários garantidos pela legislação do setor.</p><p>A decisão integra as deliberações finais da consulta pública nº 9/2026 e tem como foco coibir a prática conhecida no setor elétrico como \"gato solar\", caracterizada pela expansão da capacidade instalada de painéis fotovoltaicos sem comunicação ou aval da concessionária. Segundo a avaliação técnica do órgão regulador, o aumento clandestino de injeção de energia sobrecarrega as redes de distribuição, compromete a segurança operativa do sistema e gera distorções no modelo de compensação tarifária.</p><h2>Condições estabelecidas pela regra de transição</h2><p>Pelas diretrizes definidas pela Aneel sob a relatoria do diretor Gentil Nogueira de Sá Júnior, o consumidor que desejar regularizar a unidade geradora precisará cumprir três etapas obrigatórias perante a distribuidora:</p><ul><li>Reconhecer formalmente a ocorrência da irregularidade nas instalações;</li><li>Solicitar a formalização e a regularização da central de geração distribuída junto à concessionária responsável;</li><li>Quitar integralmente os valores devidos decorrentes da revisão de faturamento relativa à energia injetada sem autorização.</li></ul><p>Ao atender a essas exigências dentro da janela temporal estabelecida, o consumidor mantém o enquadramento original como GD I exclusivamente para a potência inicialmente aprovada no projeto. A capacidade excedente instalada de forma irregular será enquadrada nas categorias GD II ou GD III, aplicando-se as regras mais recentes de remuneração pelo uso da rede elétrica.</p><h2>Diferenças em relação às normas anteriores</h2><p>Pela regulamentação que vinha sendo aplicada, qualquer ampliação não autorizada implicava a desclassificação imediata e definitiva de toda a usina da categoria GD I. Com isso, o titular perdia por completo o direito aos descontos integrais garantidos pelo marco legal da geração distribuída (Lei nº 14.300/2022), válidos até o encerramento de 2045 para quem já possuía a conexão homologada ou solicitada no primeiro ano de vigência da lei.</p><p>Conforme sustentou o relator no processo, a penalidade com perda total desestimulava a busca espontânea pela regularização das centrais geradoras, dificultando o mapeamento real das cargas conectadas. A nova fórmula preserva o direito adquirido sobre a capacidade original e submete apenas o volume acrescido às normas com incidência gradual de encargos setoriais.</p><h2>Prazos e penalidades a partir de julho de 2027</h2><p>A Aneel fixou critérios rígidos para o período posterior à janela transitória. Os consumidores com centrais alteradas que não concluírem a regularização até o dia 30 de junho de 2027 perderão o direito ao enquadramento como GD I sobre a totalidade da instalação, e não apenas sobre o excedente.</p><p>O mesmo rigor será imposto às modificações futuras: ampliações realizadas a partir de 1º de julho de 2027 sem autorização formal das distribuidoras acarretarão a desclassificação integral de toda a central geradora, sujeitando todo o volume produzido às regras menos vantajosas de compensação.</p><h2>O que observar no financiamento e no orçamento</h2><p>Para quem contratou financiamento de sistemas fotovoltaicos ou planeja novas etapas de expansão, a conformidade documental junto à distribuidora é determinante para manter as projeções financeiras da economia de energia. A eventual necessidade de quitar revisões de faturamento retroativas e a aplicação de encargos sobre a capacidade excedente podem alterar o fluxo de caixa mensal previsto para quitar as parcelas do investimento.</p>",
+    "foto_busca": "solar panels rooftop",
+    "tipo": "noticia",
+    "foto": {
+      "id": 5622969,
+      "autor": "fietzfotos",
+      "autorUrl": "https://pixabay.com/users/fietzfotos-6795508/",
+      "pagina": "https://pixabay.com/photos/solar-energy-solar-panels-5622969/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "banco-central-prepara-novas-regras-de-seguranca-e-recursos-para-o-pix-em-2027",
     "categoria": "financeiro",
     "titulo": "Banco Central prepara novas regras de segurança e recursos para o Pix em 2027",

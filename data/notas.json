@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-09-eletrificados-atingem-28-3-das-vendas-em",
+    "data": "2026-12-09",
+    "categoria": "mercado",
+    "titulo": "Eletrificados atingem 28,3% das vendas em novembro no Brasil",
+    "texto": "Em novembro de 2026, os modelos eletrificados alcançaram 62.235 unidades vendidas no Brasil, o equivalente a 28,3% dos automóveis novos no mês, segundo dados da Fenabrave. O segmento de híbridos somou 41.296 emplacamentos no período, tendo o GWM Haval H6 na liderança ao atingir 5.899 registros.",
+    "fontes": [
+      {
+        "nome": "Vrum",
+        "url": "https://www.vrum.com.br/avaliacoes/2026/12/7550296-carros-eletricos-e-hibridos-ja-representam-25-das-vendas-no-brasil-aponta-fenabrave.html",
+        "data": "2026-12-07"
+      },
+      {
+        "nome": "Notícias R7",
+        "url": "https://noticias.r7.com/prisma/autos-carros/haval-h6-lidera-entre-os-hibridos-supera-o-compass-e-ve-byd-atto-2-disparar-em-novembro-de-2026-07122026/",
+        "data": "2026-12-07"
+      }
+    ],
+    "foto": {
+      "id": 1957037,
+      "autor": "TerriC",
+      "autorUrl": "https://pixabay.com/users/TerriC-4014469/",
+      "pagina": "https://pixabay.com/photos/car-thunderbird-drive-driving-1957037/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-08-copom-deve-manter-juros-em-13-75",
     "data": "2026-12-08",
     "categoria": "economia",

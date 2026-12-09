@@ -748,5 +748,25 @@
     "fatos": 2
    }
   }
+ },
+ "2026-12-09": {
+  "artigo": {
+   "aprovados": 1,
+   "reprovados": 4,
+   "sem_novidade": 0,
+   "criterios": {
+    "sem_generico": 1,
+    "fatos": 2,
+    "original": 1
+   }
+  },
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 1,
+   "sem_novidade": 1,
+   "criterios": {
+    "fatos": 1
+   }
+  }
  }
 }
