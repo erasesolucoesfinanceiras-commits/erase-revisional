@@ -768,5 +768,13 @@
     "fatos": 1
    }
   }
+ },
+ "2026-12-10": {
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 0,
+   "sem_novidade": 1,
+   "criterios": {}
+  }
  }
 }

@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-10-copom-mantem-selic-em-13-75-ao-ano-na-ul",
+    "data": "2026-12-10",
+    "categoria": "economia",
+    "titulo": "Copom mantém Selic em 13,75% ao ano na última reunião de 2026",
+    "texto": "O Comitê de Política Monetária (Copom) do Banco Central manteve a taxa básica de juros em 13,75% ao ano por unanimidade. Com a preservação desse patamar no encerramento de 2026, as taxas de juros bancárias tendem a continuar elevadas, encarecendo o crédito e exigindo maior cautela de quem pretende contratar um financiamento de veículo.",
+    "fontes": [
+      {
+        "nome": "CBN",
+        "url": "https://cbn.globo.com/economia/noticia/2026/12/09/copom-mantem-selic-em-1375percent-ao-ano.ghtml",
+        "data": "2026-12-09"
+      },
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/economia/copom-mantem-selic-em-1375-na-ultima-reuniao-do-ano/",
+        "data": "2026-12-09"
+      }
+    ],
+    "foto": {
+      "id": 18134,
+      "autor": "PublicDomainPictures",
+      "autorUrl": "https://pixabay.com/users/PublicDomainPictures-14/",
+      "pagina": "https://pixabay.com/photos/coins-money-profit-savings-stack-18134/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-09-eletrificados-atingem-28-3-das-vendas-em",
     "data": "2026-12-09",
     "categoria": "mercado",
