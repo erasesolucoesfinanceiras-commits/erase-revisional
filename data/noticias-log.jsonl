@@ -3385,3 +3385,5 @@
 {"quando":"2026-12-10T04:55:35.858Z","data":"2026-12-10","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-10T04:55:35.858Z","data":"2026-12-10","evento":"uso_gemini","pedidos":17,"ok":15,"por_status":{"503":2}}
 {"quando":"2026-12-10T04:56:40.908Z","data":"2026-12-10","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-economia"],"resposta":""}
+{"quando":"2026-12-10T07:00:49.965Z","data":"2026-12-10","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-10T07:00:49.965Z","data":"2026-12-10","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
