@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-11-senado-aprova-aumento-da-csll-de-bancos",
+    "data": "2026-12-11",
+    "categoria": "financeiro",
+    "titulo": "Senado aprova aumento da CSLL de bancos para 25%; projeto volta à Câmara",
+    "texto": "O Senado aprovou o PL 6.155/2026, que eleva a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25% a partir de abril de 2027. A medida integra o pacote de ajuste fiscal do governo federal e, por ter sido modificada durante a votação pelos senadores, retornou para nova análise da Câmara dos Deputados.",
+    "fontes": [
+      {
+        "nome": "Senado Federal",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+        "data": "2026-12-10"
+      },
+      {
+        "nome": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+        "data": "2026-12-10"
+      }
+    ],
+    "foto": {
+      "id": "u-9rDB_q2luaQ",
+      "autor": "Claudio Schwarz",
+      "autorUrl": "https://unsplash.com/@purzlbaum?utm_source=erase-revisional&utm_medium=referral",
+      "pagina": "https://unsplash.com/photos/a-car-parked-on-the-side-of-the-road-9rDB_q2luaQ?utm_source=erase-revisional&utm_medium=referral",
+      "fonte": "Unsplash"
+    }
+  },
+  {
     "id": "2026-12-10-copom-mantem-selic-em-13-75-ao-ano-na-ul",
     "data": "2026-12-10",
     "categoria": "economia",

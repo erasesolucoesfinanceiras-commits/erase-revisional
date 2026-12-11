@@ -1,5 +1,39 @@
 [
   {
+    "slug": "producao-de-veiculos-sobe-7-7-mas-kits-importados-puxam-alta-diz-anfavea",
+    "categoria": "mercado",
+    "titulo": "Produção de veículos sobe 7,7%, mas kits importados puxam alta, diz Anfavea",
+    "resumo": "Balanço da Anfavea aponta 2,65 milhões de veículos produzidos até novembro de 2026, com 90% do acréscimo fabril atrelado a kits desmontados importados.",
+    "data": "2026-12-11",
+    "fontes": [
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/empresas/noticia/2026/12/09/producao-e-venda-de-veiculos-no-brasil-crescem-no-ano-mas-importado-chines-preocupa-setor.ghtml",
+        "data": "2026-12-09"
+      },
+      {
+        "nome": "Quatro Rodas",
+        "url": "https://quatrorodas.abril.com.br/noticias/producao-de-carros-cresce-7-7-mas-90-vem-de-kits-importados/",
+        "data": "2026-12-09"
+      },
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/economia/producao-de-veiculos-cai-98-em-novembro-mas-vendas-aumentam-diz-anfavea/",
+        "data": "2026-12-09"
+      }
+    ],
+    "corpo": "<p>A indústria automotiva brasileira produziu 2,65 milhões de autoveículos entre janeiro e novembro de 2026, acumulando uma elevação de 7,7% em relação aos onze primeiros meses de 2025. O levantamento da Associação Nacional dos Fabricantes de Veículos Automotores (Anfavea) contempla a soma de automóveis de passeio, comerciais leves, caminhões e ônibus. Apesar do avanço em termos quantitativos de unidades fabricadas, a entidade demonstrou preocupação quanto à estrutura e ao perfil dessa expansão industrial.</p><h2>Maior parte do crescimento produtivo vem de kits externos</h2><p>No acumulado do ano até novembro, a expansão fabril representou aproximadamente 190 mil autoveículos a mais frente a igual intervalo do ano anterior. No entanto, segundo a Anfavea, cerca de 90% desse acréscimo foi composto pela montagem de veículos a partir de conjuntos desmontados (sistemas CKD e SKD) originários do exterior, procedentes sobretudo da China.</p><p>Em contrapartida, a produção de veículos associada a etapas de maior complexidade industrial no país respondeu por apenas 10% do avanço verificado. Em termos práticos, esse modelo fabril tradicional representou 0,8 ponto percentual do índice geral de 7,7% de alta registrado pela indústria. O presidente da Anfavea, Igor Calvet, destacou em pronunciamento que o avanço nos moldes atuais gera efeitos desafiadores na cadeia produtiva e no volume de postos de trabalho da indústria instalada, provocando medidas como planos de demissão voluntária e lay-offs entre montadoras locais.</p><h2>Vendas internas em alta e avanço de modelos importados</h2><p>Em contraste com a discussão sobre a cadeia produtiva, o mercado comercial interno manteve trajetória de expansão ao longo de 2026. Os emplacamentos de veículos novos totalizaram 2,79 milhões de unidades de janeiro a novembro, o que equivale a um crescimento de 15,9% na comparação anual. No mês de novembro isolado, os emplacamentos chegaram a 272,7 mil autoveículos, assinalando avanço de 2,7% na comparação direta com outubro e expansão de 14,3% sobre novembro de 2025.</p><p>A oferta de veículos importados prontos também ampliou sua fatia no mercado automotivo brasileiro. De janeiro a novembro, os desembarques de unidades fabricadas fora do Brasil totalizaram 576 mil veículos, registrando um salto de 29,8% frente a igual intervalo do ano passado. Com esse resultado, os modelos montados no exterior passaram a responder por 20,6% de todos os emplacamentos do mercado interno, atingindo a sua maior proporção desde 2017. Em novembro, as importações somaram 55,4 mil unidades, com retração de 2,4% ante outubro e alta de 32,9% frente a novembro de 2025, correspondendo a 20,3% do total de veículos registrados no mês.</p><h2>Desempenho da produção mensal e exportações acumuladas</h2><p>Ao analisar a produção restrita ao mês de novembro, o volume de veículos fabricados somou 229,7 mil unidades. O resultado representou uma desaceleração de 9,8% em relação ao total registrado no mês de outubro, embora ainda indique um crescimento de 4,8% quando confrontado com o desempenho verificado em novembro de 2025.</p><p>Por sua vez, o segmento voltado às vendas externas acumulou retração no balanço anual. No período de janeiro a novembro de 2026, as montadoras exportaram 394,1 mil veículos, registrando uma queda de 22,7% em relação ao mesmo período de 2025, refletindo o redirecionamento dos volumes fabris e a concorrência nos mercados externos.</p><h2>O que a pessoa que financia pode observar na prática</h2><p>Para o consumidor que planeja adquirir um veículo por meio de financiamento, a mudança no perfil da oferta brasileira traz impactos que podem ser avaliados antes da assinatura do contrato. Com a maior presença de modelos montados a partir de kits externos ou importados diretamente, é prudente checar a cobertura de assistência técnica autorizada, o custo médio e a agilidade na reposição de componentes mecânicos e de funilaria, além da cotação do seguro automotivo. Esses fatores, somados às taxas de juros, encargos e ao Custo Efetivo Total (CET) das parcelas, interferem de forma direta no orçamento mensal e no custo de manutenção do bem durante toda a vigência do crédito.</p>",
+    "foto_busca": "car assembly vehicle financing",
+    "tipo": "noticia",
+    "foto": {
+      "id": 1400243,
+      "autor": "WildPixar",
+      "autorUrl": "https://pixabay.com/users/WildPixar-2381951/",
+      "pagina": "https://pixabay.com/photos/buick-oldtimer-old-car-blue-car-1400243/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "aneel-define-prazo-ate-junho-de-2027-para-regularizar-sistemas-de-geracao-propri",
     "categoria": "energia-solar",
     "titulo": "Aneel define prazo até junho de 2027 para regularizar sistemas de geração própria",
