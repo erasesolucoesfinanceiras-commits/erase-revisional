@@ -3446,3 +3446,5 @@
 {"quando":"2026-12-12T04:02:05.350Z","data":"2026-12-12","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-energia-solar"],"resposta":""}
 {"quando":"2026-12-12T06:50:16.165Z","data":"2026-12-12","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-12T06:50:16.166Z","data":"2026-12-12","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
+{"quando":"2026-12-12T08:53:01.226Z","data":"2026-12-12","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-12T08:53:01.227Z","data":"2026-12-12","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
