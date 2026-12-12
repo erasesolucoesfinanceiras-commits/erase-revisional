@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-12-aneel-aprova-tarifa-hora-certa-e-flexibi",
+    "data": "2026-12-12",
+    "categoria": "energia-solar",
+    "titulo": "Aneel aprova Tarifa Hora Certa e flexibiliza regra para geração solar até 2045",
+    "texto": "A diretoria colegiada da Aneel aprovou as regras da Tarifa Hora Certa para consumidores de baixa tensão. A resolução permite que participantes da geração distribuída da faixa GD I optem por tarifas sem variação por horário até o fim de 2045. Para os demais perfis, a cobrança por períodos do dia começará a ser aplicada de modo escalonado entre abril de 2028 e abril de 2031, conforme o volume de energia recebida ou injetada na rede.",
+    "fontes": [
+      {
+        "nome": "megawhat",
+        "url": "https://megawhat.uol.com.br/regulacao/aneel-flexibiliza-tarifa-horaria-para-geracao-distribuida-ate-2045/",
+        "data": "2026-12-11"
+      },
+      {
+        "nome": "GOV.BR",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/como-fica-a-tarifa-hora-certa-para-quem-tem-geracao-propria",
+        "data": "2026-12-11"
+      }
+    ],
+    "foto": {
+      "id": 6239423,
+      "autor": "Caniceus",
+      "autorUrl": "https://pixabay.com/users/Caniceus-15612619/",
+      "pagina": "https://pixabay.com/photos/photovoltaic-solar-energy-6239423/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-11-senado-aprova-aumento-da-csll-de-bancos",
     "data": "2026-12-11",
     "categoria": "financeiro",
