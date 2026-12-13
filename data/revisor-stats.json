@@ -800,5 +800,21 @@
    "sem_novidade": 3,
    "criterios": {}
   }
+ },
+ "2026-12-13": {
+  "artigo": {
+   "aprovados": 1,
+   "reprovados": 1,
+   "sem_novidade": 1,
+   "criterios": {
+    "sem_generico": 1
+   }
+  },
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 0,
+   "sem_novidade": 5,
+   "criterios": {}
+  }
  }
 }

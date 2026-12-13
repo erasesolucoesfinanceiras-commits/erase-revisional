@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-13-comissao-do-senado-aprova-credito-rural",
+    "data": "2026-12-13",
+    "categoria": "credito-rural",
+    "titulo": "Comissão do Senado aprova crédito rural para usinas solares de cooperativas",
+    "texto": "A Comissão de Agricultura e Reforma Agrária do Senado aprovou o Projeto de Lei 1.707/2024, que autoriza cooperativas de agricultores familiares a contratar crédito rural para a implantação de pequenas usinas de energia solar. A proposta, relatada pelo senador Sérgio Petecão, visa incentivar a geração própria e modelos sustentáveis no campo, seguindo agora para votação na Comissão de Assuntos Econômicos.",
+    "fontes": [
+      {
+        "nome": "Senado Federal",
+        "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-libera-credito-rural-para-usinas-solares-de-cooperativas",
+        "data": "2026-12-11"
+      },
+      {
+        "nome": "mundocoop.com.br",
+        "url": "https://mundocoop.com.br/agronegocio/cooperativas-da-agricultura-familiar-poderao-usar-credito-rural-para-financiar-usinas-solares/",
+        "data": "2026-12-11"
+      }
+    ],
+    "foto": {
+      "id": 5527599,
+      "autor": "manfredrichter",
+      "autorUrl": "https://pixabay.com/users/manfredrichter-4055600/",
+      "pagina": "https://pixabay.com/photos/tractor-farm-roller-agriculture-5527599/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-12-aneel-aprova-tarifa-hora-certa-e-flexibi",
     "data": "2026-12-12",
     "categoria": "energia-solar",
