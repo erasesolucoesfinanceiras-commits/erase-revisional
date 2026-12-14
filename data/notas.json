@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-14-cmn-amplia-teto-de-financiamentos-a-gove",
+    "data": "2026-12-14",
+    "categoria": "financeiro",
+    "titulo": "CMN amplia teto de financiamentos a governos locais para R$ 32,625 bilhões",
+    "texto": "O Conselho Monetário Nacional autorizou o acréscimo de R$ 1 bilhão na margem de empréstimos destinados a governos locais em 2026. Com essa decisão, o teto anual autorizado para o setor público subiu de R$ 31,625 bilhões para R$ 32,625 bilhões. Segundo o Ministério da Fazenda, a verba reforça financiamentos com garantia da União, cujo sublimite avançou de R$ 11 bilhões para R$ 12 bilhões.",
+    "fontes": [
+      {
+        "nome": "Poder360",
+        "url": "https://www.poder360.com.br/poder-economia/cmn-amplia-limite-de-credito-para-estados-e-municipios-em-r-1-bi/",
+        "data": "2026-12-11"
+      },
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/brasil/noticia/2026/12/11/cmn-eleva-em-r-1-bi-limite-de-crdito-para-estados-e-municpios-em-2026.ghtml",
+        "data": "2026-12-11"
+      }
+    ],
+    "foto": {
+      "id": 3100603,
+      "autor": "Ralphs_Fotos",
+      "autorUrl": "https://pixabay.com/users/Ralphs_Fotos-1767157/",
+      "pagina": "https://pixabay.com/photos/autohandel-autokaufmann-car-sales-3100603/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-13-comissao-do-senado-aprova-credito-rural",
     "data": "2026-12-13",
     "categoria": "credito-rural",

@@ -816,5 +816,15 @@
    "sem_novidade": 5,
    "criterios": {}
   }
+ },
+ "2026-12-14": {
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 1,
+   "sem_novidade": 6,
+   "criterios": {
+    "original": 1
+   }
+  }
  }
 }
