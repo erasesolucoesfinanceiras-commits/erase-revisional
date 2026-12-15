@@ -3541,3 +3541,4 @@
 {"quando":"2026-12-15T08:57:00.885Z","data":"2026-12-15","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
 {"quando":"2026-12-15T08:57:01.409Z","data":"2026-12-15","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-15T08:57:01.409Z","data":"2026-12-15","evento":"uso_gemini","pedidos":26,"ok":15,"por_status":{"429":4,"503":7}}
+{"quando":"2026-12-15T08:57:35.799Z","data":"2026-12-15","evento":"indexnow","resultado":"enviado","status":200,"enviadas":4,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/noticias/governo-estuda-retirar-teto-de-12-ao-ano-nos-juros-de-credito-com-a-poupanca","https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/artigos","https://revisional.eraseconsulta.com.br/categoria-imoveis"],"resposta":""}
