@@ -1,5 +1,34 @@
 [
   {
+    "slug": "governo-estuda-retirar-teto-de-12-ao-ano-nos-juros-de-credito-com-a-poupanca",
+    "categoria": "imoveis",
+    "titulo": "Governo estuda retirar teto de 12% ao ano nos juros de crédito com a poupança",
+    "resumo": "Proposta em análise na Fazenda avalia derrubar limite legal de juros no SFH diante da Selic em 13,75%, o que pode alterar o custo do financiamento habitacional.",
+    "data": "2026-12-15",
+    "fontes": [
+      {
+        "nome": "O GLOBO",
+        "url": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-estuda-mudar-financiamento-da-casa-propria-com-recursos-da-poupanca-vai-ficar-mais-caro.ghtml",
+        "data": "2026-12-14"
+      },
+      {
+        "nome": "obairrista.news",
+        "url": "https://obairrista.news/materia/governo-estuda-derrubar-teto-de-12-por-cento-ao-ano-nos-juros-do-financiamento-aeed95",
+        "data": "2026-12-14"
+      }
+    ],
+    "corpo": "<p>O governo federal avalia retirar o limite que fixa em 12% ao ano a taxa máxima de juros para financiamentos imobiliários concedidos com recursos da caderneta de poupança. A medida compõe os estudos em andamento no Ministério da Fazenda para a implementação do novo modelo do Sistema Brasileiro de Poupança e Empréstimo (SBPE), cuja vigência integral está prevista para ter início em janeiro.</p><p>Qualquer alteração nessa diretriz depende de deliberação formal do Conselho Monetário Nacional (CMN), instância colegiada integrada pelos ministros da Fazenda e do Planejamento e pelo presidente do Banco Central. O Ministério da Fazenda confirmou que tem mantido diálogo com entidades da incorporação imobiliária e do setor financeiro para avaliar eventuais adaptações técnicas nas normas regulatórias em conjunto com a autoridade monetária.</p><h2>Como opera o teto atual do SFH</h2><p>Pela legislação vigente, baseada na Lei 8.692, de 1993, e em normas complementares do Banco Central, as operações enquadradas no Sistema Financeiro da Habitação (SFH) possuem um custo efetivo máximo limitado a 12% ao ano, ao qual se soma a Taxa Referencial (TR), resultando em uma taxa final de cerca de 14% ao ano. Essa modalidade atende a aquisição de imóveis avaliados em até R$ 2,25 milhões.</p><p>O cálculo desse teto abrange juros, comissões contratuais e demais encargos financeiros aplicados pelas instituições financeiras, ficando de fora dessa limitação direta apenas os seguros habitacionais obrigatórios e a tarifa mensal de administração. Enquanto não ocorrer deliberação contrária e publicação formal por parte do CMN, o teto regulatório permanece plenamente aplicável aos contratos celebrados no país.</p><h2>Pressão dos juros básicos e fontes de recursos</h2><p>A discussão ganhou força devido ao cenário da taxa básica de juros, mantida pelo Banco Central em 13,75% ao ano. Quando a reforma do SBPE foi desenhada, em outubro de 2025, projetava-se uma redução contínua da taxa Selic, que na época registrava 15% ao ano. Contudo, a persistência dos juros em patamares elevados alterou a equação de rentabilidade dos bancos.</p><p>As instituições financeiras apontam que conceder financiamentos limitados ao teto de 12% tornou-se inviável devido ao avanço no custo de captação de recursos no mercado. Com a queda estrutural nos saldos da poupança — que atualmente somam R$ 746 bilhões —, o mercado depende crescentemente de títulos privados, como as letras financeiras, cujos rendimentos acompanham a Selic. Por outro lado, a caderneta de poupança rende hoje 6% ao ano acrescida da TR, o que equivale a um retorno total próximo a 8% ao ano.</p><h2>Divergências entre construtoras e entidades do setor</h2><p>A possibilidade de extinguir o teto de 12% ao ano enfrenta resistências entre participantes da cadeia da construção civil. Empresas do setor de incorporação defendem a preservação do limite de juros e sugerem, alternativamente, prorrogar por mais um ano o período de transição para o novo modelo do SBPE. Como argumento, ressaltam que o setor já foi contemplado com a liberação de R$ 30 bilhões obtidos a partir do corte no depósito compulsório da poupança recolhido ao Banco Central, que recuou de 20% para 15%.</p><p>Por sua vez, a Associação Brasileira das Entidades de Crédito Imobiliário e Poupança (Abecip) sustenta uma posição própria na discussão regulatória: a entidade propõe preservar o teto legal de 12% ao ano e, concomitantemente, ampliar a fatia obrigatória de direcionamento dos recursos captados pela poupança para o crédito imobiliário residencial de 80% para 90%.</p><h2>O que o consumidor pode observar na prática</h2><p>Para quem planeja contratar um crédito habitacional, a possível retirada do limitador legal tende a permitir que as instituições apliquem taxas de juros superiores às atualmente praticadas nas linhas atreladas à poupança. O tomador de crédito deve verificar detalhadamente a composição da taxa informada na proposta, com ênfase no Custo Efetivo Total (CET), comparando as condições oferecidas entre diferentes modalidades de indexação, prazos de amortização e políticas de contratação de seguros exigidos na operação.</p>",
+    "foto_busca": "mortgage contract documents",
+    "tipo": "noticia",
+    "foto": {
+      "id": 7356555,
+      "autor": "marcojean20",
+      "autorUrl": "https://pixabay.com/users/marcojean20-11933019/",
+      "pagina": "https://pixabay.com/photos/currency-note-wage-real-money-7356555/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "dolphin-mini-e-dolphin-lideram-vendas-de-eletricos-no-brasil-em-2026",
     "categoria": "mercado",
     "titulo": "Dolphin Mini e Dolphin lideram vendas de elétricos no Brasil em 2026",
