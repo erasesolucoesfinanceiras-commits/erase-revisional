@@ -3582,3 +3582,4 @@
 {"quando":"2026-12-15T13:37:32.058Z","data":"2026-12-15","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
 {"quando":"2026-12-15T13:37:32.732Z","data":"2026-12-15","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-15T13:37:32.732Z","data":"2026-12-15","evento":"uso_gemini","pedidos":13,"ok":6,"por_status":{"429":5,"503":2}}
+{"quando":"2026-12-15T14:45:36.204Z","data":"2026-12-15","evento":"verificacao","origem":"verificacao-diaria","acao":"tudo_certo","motivo":"último artigo 2026-12-15 (0 dia(s)), na capa do site"}
