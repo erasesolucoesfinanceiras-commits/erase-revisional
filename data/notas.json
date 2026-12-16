@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-16-balanco-aponta-2-9-milhoes-de-unidades-n",
+    "data": "2026-12-16",
+    "categoria": "imoveis",
+    "titulo": "Balanço aponta 2,9 milhões de unidades no Minha Casa, Minha Vida",
+    "texto": "Dados apresentados pelo Ministério das Cidades indicam que o programa habitacional atingiu 2,9 milhões de moradias contratadas e 1,9 milhão de entregas desde o ano de 2023, com investimentos totais que somam 452,5 bilhões de reais.",
+    "fontes": [
+      {
+        "nome": "Notícias R7",
+        "url": "https://noticias.r7.com/prisma/blog-da-farfan/ministerio-das-cidades-quer-padronizar-obras-e-reduzir-custos-de-construcao-no-minha-casa-minha-vida-15122026/",
+        "data": "2026-12-15"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+        "data": "2026-12-15"
+      }
+    ],
+    "foto": {
+      "id": 1867187,
+      "autor": "Pexels",
+      "autorUrl": "https://pixabay.com/users/Pexels-2286921/",
+      "pagina": "https://pixabay.com/photos/house-garage-driveway-architecture-1867187/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-14-cmn-amplia-teto-de-financiamentos-a-gove",
     "data": "2026-12-14",
     "categoria": "financeiro",
