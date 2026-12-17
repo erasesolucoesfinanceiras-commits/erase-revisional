@@ -853,18 +853,21 @@
  },
  "2026-12-17": {
   "artigo": {
-   "aprovados": 0,
-   "reprovados": 1,
+   "aprovados": 1,
+   "reprovados": 3,
    "sem_novidade": 4,
    "criterios": {
-    "original": 1
+    "original": 2,
+    "fatos": 1
    }
   },
   "nota": {
-   "aprovados": 0,
-   "reprovados": 0,
-   "sem_novidade": 5,
-   "criterios": {}
+   "aprovados": 1,
+   "reprovados": 2,
+   "sem_novidade": 6,
+   "criterios": {
+    "fontes": 2
+   }
   }
  }
 }

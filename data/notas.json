@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-17-cde-de-2027-e-reducao-de-subsidios",
+    "data": "2026-12-17",
+    "categoria": "energia-solar",
+    "titulo": "CDE de 2027 e redução de subsídios",
+    "texto": "A ANEEL aprovou o orçamento da CDE para 2027 em R$ 56,4 bilhões, com um novo Encargo Complementar de Recursos. O mecanismo reduzirá os descontos da micro e minigeração distribuída por meio de um fator de 52,9%.",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/tarifa-hora-certa-associacoes-mudancas-gd1/",
+        "data": "2026-12-14"
+      },
+      {
+        "nome": "Click Petróleo e Gás",
+        "url": "https://clickpetroleoegas.com.br/cde-2027-orcamento-56-bilhoes-ecr-energia-solar-ctl01/",
+        "data": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-balanco-aponta-2-9-milhoes-de-unidades-n",
     "data": "2026-12-16",
     "categoria": "imoveis",
