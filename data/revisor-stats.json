@@ -850,5 +850,21 @@
     "original": 1
    }
   }
+ },
+ "2026-12-17": {
+  "artigo": {
+   "aprovados": 0,
+   "reprovados": 1,
+   "sem_novidade": 4,
+   "criterios": {
+    "original": 1
+   }
+  },
+  "nota": {
+   "aprovados": 0,
+   "reprovados": 0,
+   "sem_novidade": 5,
+   "criterios": {}
+  }
  }
 }
