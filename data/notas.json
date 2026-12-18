@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-18-cmn-autoriza-bancos-a-contratar-linhas-p",
+    "data": "2026-12-18",
+    "categoria": "credito-rural",
+    "titulo": "CMN autoriza bancos a contratar linhas para composição de dívidas rurais",
+    "texto": "O Conselho Monetário Nacional autorizou as instituições financeiras a contratar linha de crédito para compor e amortizar dívidas rurais, além de prorrogar operações enquadráveis. A medida, regulamentada pela Resolução CMN nº 5.360 em cumprimento à Lei nº 15.577, atende produtores e cooperativas, permitindo renegociar débitos como parcelas de investimento e capital de giro para reorganizar a capacidade financeira no campo.",
+    "fontes": [
+      {
+        "nome": "GOV.BR",
+        "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-do-cmn/2026/dezembro/cmn-autoriza-instituicoes-financeiras-a-contratar-linha-de-credito-para-compor-dividas-para-liquidacao-amortizacao-de-operacoes-de-credito-rural",
+        "data": "2026-12-17"
+      },
+      {
+        "nome": "Migalhas",
+        "url": "https://www.migalhas.com.br/depeso/470753/credito-rural-governanca-para-a-proxima-safra",
+        "data": "2026-12-17"
+      }
+    ],
+    "foto": {
+      "id": 6625450,
+      "autor": "3345557",
+      "autorUrl": "https://pixabay.com/users/3345557-3345557/",
+      "pagina": "https://pixabay.com/photos/farm-tractor-plow-tillage-6625450/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-17-cde-de-2027-e-reducao-de-subsidios",
     "data": "2026-12-17",
     "categoria": "energia-solar",
