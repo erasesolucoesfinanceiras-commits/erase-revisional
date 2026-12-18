@@ -3741,3 +3741,4 @@
 {"quando":"2026-12-18T18:30:14.011Z","data":"2026-12-18","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
 {"quando":"2026-12-18T21:14:38.074Z","data":"2026-12-18","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-18T21:14:38.075Z","data":"2026-12-18","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
+{"quando":"2026-12-18T22:58:47.997Z","data":"2026-12-18","evento":"verificacao","origem":"verificacao-diaria","acao":"tudo_certo","motivo":"último artigo 2026-12-17 (1 dia(s)), na capa do site"}
