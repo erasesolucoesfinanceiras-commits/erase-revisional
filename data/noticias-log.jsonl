@@ -3739,3 +3739,5 @@
 {"quando":"2026-12-18T16:51:08.274Z","data":"2026-12-18","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-credito-rural"],"resposta":""}
 {"quando":"2026-12-18T18:30:14.011Z","data":"2026-12-18","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-18T18:30:14.011Z","data":"2026-12-18","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
+{"quando":"2026-12-18T21:14:38.074Z","data":"2026-12-18","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-18T21:14:38.075Z","data":"2026-12-18","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
