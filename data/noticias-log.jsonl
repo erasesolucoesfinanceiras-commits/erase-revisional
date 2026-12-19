@@ -3782,3 +3782,4 @@
 {"quando":"2026-12-19T16:06:29.517Z","data":"2026-12-19","evento":"erro","tipo":"nota","motivo":"tempo do job esgotado esperando o Gemini"}
 {"quando":"2026-12-19T16:06:30.082Z","data":"2026-12-19","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-19T16:06:30.082Z","data":"2026-12-19","evento":"uso_gemini","pedidos":29,"ok":13,"por_status":{"429":4,"503":12}}
+{"quando":"2026-12-19T16:07:04.697Z","data":"2026-12-19","evento":"indexnow","resultado":"enviado","status":200,"enviadas":4,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/noticias/minha-casa-minha-vida-tera-teto-de-r-290-mil-e-juros-menores-em-2027","https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/artigos","https://revisional.eraseconsulta.com.br/categoria-imoveis"],"resposta":""}
