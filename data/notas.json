@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-20-bc-endurece-regras-para-administradoras",
+    "data": "2026-12-20",
+    "categoria": "consorcio-seguros",
+    "titulo": "BC endurece regras para administradoras de consórcio no país",
+    "texto": "O Banco Central e o Conselho Monetário Nacional estabeleceram novas exigências para administradoras de consórcio no país. Pela nova norma, as instituições devem possuir sede física exclusiva e de uso efetivo, vedando escritórios virtuais e espaços compartilhados fora do mesmo conglomerado. Além disso, a autorização concedida perderá a validade se o início das operações não ocorrer no prazo de até 12 meses.",
+    "fontes": [
+      {
+        "nome": "O GLOBO",
+        "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-proibe-escritorio-virtual-e-endurece-regras-para-autorizar-instituicoes-financeiras.ghtml",
+        "data": "2026-12-17"
+      },
+      {
+        "nome": "atlaspublico",
+        "url": "https://atlaspublico.com.br/bcb/noticias/bcb-exige-sede-exclusiva-de-administradoras-de-consorcio-e-112499",
+        "data": "2026-12-17"
+      }
+    ],
+    "foto": {
+      "id": 2157347,
+      "autor": "andreas160578",
+      "autorUrl": "https://pixabay.com/users/andreas160578-2383079/",
+      "pagina": "https://pixabay.com/photos/auto-financing-financing-2157347/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-18-cmn-autoriza-bancos-a-contratar-linhas-p",
     "data": "2026-12-18",
     "categoria": "credito-rural",
