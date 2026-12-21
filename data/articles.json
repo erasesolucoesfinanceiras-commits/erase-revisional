@@ -1,5 +1,39 @@
 [
   {
+    "slug": "mercado-e-banco-central-elevam-projecao-de-inflacao-para-2027-e-preveem-selic-al",
+    "categoria": "economia",
+    "titulo": "Mercado e Banco Central elevam projeção de inflação para 2027 e preveem Selic alta",
+    "resumo": "O Banco Central e o boletim Focus ajustaram projeções de inflação e PIB para 2027. Veja como o cenário de Selic mantida em 13,75% ao ano afeta o financiamento de veículos.",
+    "data": "2026-12-21",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+        "data": "2026-12-21"
+      },
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/17/ipca-tem-chance-de-67percent-de-estourar-meta-de-inflacao-tambem-em-2027-diz-bc.ghtml",
+        "data": "2026-12-17"
+      },
+      {
+        "nome": "ISTOÉ Independente",
+        "url": "https://istoe.com.br/banco-central-corta-previsao-crescimento-pib-brasil-2027",
+        "data": "2026-12-17"
+      }
+    ],
+    "corpo": "<p>As projeções mais recentes do Banco Central e do mercado financeiro indicam que a economia brasileira enfrentará um período prolongado de inflação pressionada e taxas de juros em patamares elevados. No Relatório de Política Monetária (RPM) divulgado em 17 de dezembro de 2026, a autoridade monetária revisou estimativas de crescimento e preços, enquanto o boletim Focus divulgado em 21 de dezembro de 2026 confirmou ajustes nas expectativas dos agentes financeiros para os próximos anos.</p><h2>Projeções de inflação permanecem acima do teto da meta</h2><p>De acordo com os dados apresentados no Relatório de Política Monetária do Banco Central, a probabilidade de o Índice Nacional de Preços ao Consumidor Amplo (IPCA) encerrar o ano de 2026 acima do teto da meta é de 100%, enquanto a chance de ficar abaixo do piso é de 0%. Para o ano de 2027, o documento aponta uma probabilidade de 67% de a inflação ultrapassar o limite superior estabelecido. O Banco Central estima uma inflação de 5,1% para 2027, podendo alcançar 6,05% no acumulado de 12 meses até fevereiro do próximo ano.</p><p>As estimativas coletadas pelo boletim Focus na sondagem semanal divulgada em 21 de dezembro de 2026 também mostram avanço nas expectativas. A projeção mediana do mercado para a inflação oficial em 2027 subiu de 5,32% para 5,38%. Para 2026, a estimativa manteve-se em 5,20%. Ambas as projeções situam-se acima do centro da meta oficial de 3%, que possui margem de tolerância de 1,5 ponto percentual para mais ou para menos, definindo o teto em 4,5%. Segundo dados do IBGE citados no relatório Focus, o IPCA acumulado em 12 meses até novembro registrou 4,82%.</p><h2>Revisão do PIB e trajetória esperada para a taxa Selic</h2><p>Além da pressão sobre os preços, os relatórios sinalizam uma desaceleração da atividade econômica no país. No Relatório de Política Monetária, o Banco Central reduziu pela metade a estimativa de expansão do Produto Interno Bruto (PIB) em 2027, passando de 1,4% para 0,7%. A projeção de crescimento para 2026 também foi ajustada de 1,8% para 1,7%. No boletim Focus de 21 de dezembro, a estimativa do mercado financeiro para a alta do PIB em 2027 foi cortada para 0,6%, com previsão de 1,69% para 2026.</p><p>Diante do cenário de inflação elevada, o Comitê de Política Monetária (Copom) manteve a taxa básica de juros (Selic) em 13,75% ao ano na reunião realizada em 9 de dezembro de 2026. Quanto aos desdobramentos futuros da taxa de juros, o boletim Focus registrou uma redução na estimativa mediana da Selic ao final de 2027, passando de 13% para 12,75% ao ano. Para os anos seguintes, o mercado projeta a taxa em 11% ao fim de 2028 e 10,5% ao término de 2029.</p><h2>Como o cenário de juros e inflação impacta o financiamento de veículos</h2><p>A manutenção da taxa Selic no patamar de 13,75% ao ano e as projeções que indicam juros de 12,75% ao final de 2027 influenciam diretamente as condições de crédito oferecidas no mercado automotivo. A taxa básica de juros é a principal referência para o custo de captação de recursos das instituições financeiras. Quando a Selic se mantém elevada, os bancos repassam esses custos para as operações de crédito bancário, incluindo o financiamento de veículos novos e usados.</p><p>Com a inflação persistente e a desaceleração da atividade produtiva, o poder de compra do consumidor sofre impactos acumulados, enquanto o custo total dos empréstimos e financiamentos tende a permanecer elevado por mais tempo. Além disso, o cenário de menor ritmo de crescimento econômico pode levar as instituições a manterem critérios mais rígidos na avaliação de risco de crédito.</p><h2>O que observar na prática ao financiar um veículo</h2><p>Para o consumidor que planeja assinar um contrato de financiamento de veículo ou busca renegociar uma operação em andamento, o cenário exige atenção detalhada às taxas contratuais. É recomendável comparar o Custo Efetivo Total (CET) informado pelas instituições financeiras, pois esse indicador abrange não apenas a taxa de juros nominal, mas também encargos, tributos e tarifas administrativas cobradas na operação. Acompanhar as projeções de juros do mercado ajuda a compreender as variações no custo total do crédito ao longo do tempo.</p>",
+    "foto_busca": "car financing contract document",
+    "tipo": "noticia",
+    "foto": {
+      "id": 3100563,
+      "autor": "Ralphs_Fotos",
+      "autorUrl": "https://pixabay.com/users/Ralphs_Fotos-1767157/",
+      "pagina": "https://pixabay.com/photos/handshake-agreement-trade-business-3100563/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "minha-casa-minha-vida-tera-teto-de-r-290-mil-e-juros-menores-em-2027",
     "categoria": "imoveis",
     "titulo": "Minha Casa, Minha Vida terá teto de R$ 290 mil e juros menores em 2027",

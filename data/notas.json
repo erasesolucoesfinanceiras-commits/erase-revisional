@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-21-gm-investe-r-1-4-bilhao-em-fabrica-no-ce",
+    "data": "2026-12-21",
+    "categoria": "mercado",
+    "titulo": "GM investe R$ 1,4 bilhão em fábrica no Ceará",
+    "texto": "A General Motors anunciou acordo para comprar a planta da PACE em Horizonte, no Ceará, com previsão de investir R$ 1,4 bilhão para ampliar a produção de veículos eletrificados no país, conforme divulgado pela empresa.",
+    "fontes": [
+      {
+        "nome": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/ipva-2027-onde-comprar-carros-eletricos-e-hibridos-sem-pagar-imposto/",
+        "data": "2026-12-21"
+      },
+      {
+        "nome": "G1 Carros",
+        "url": "https://g1.globo.com/carros/noticia/2026/12/18/gm-pace-aquisicao.ghtml",
+        "data": "2026-12-18"
+      }
+    ],
+    "foto": {
+      "id": 945619,
+      "autor": "Picsues",
+      "autorUrl": "https://pixabay.com/users/Picsues-1416498/",
+      "pagina": "https://pixabay.com/photos/contract-business-document-sign-945619/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-20-bc-endurece-regras-para-administradoras",
     "data": "2026-12-20",
     "categoria": "consorcio-seguros",
