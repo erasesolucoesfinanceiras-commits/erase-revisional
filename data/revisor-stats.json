@@ -901,5 +901,19 @@
    "sem_novidade": 13,
    "criterios": {}
   }
+ },
+ "2026-12-21": {
+  "artigo": {
+   "aprovados": 0,
+   "reprovados": 0,
+   "sem_novidade": 7,
+   "criterios": {}
+  },
+  "nota": {
+   "aprovados": 0,
+   "reprovados": 0,
+   "sem_novidade": 4,
+   "criterios": {}
+  }
  }
 }
