@@ -4045,3 +4045,5 @@
 {"quando":"2026-12-23T19:56:45.865Z","data":"2026-12-23","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-23T19:56:45.865Z","data":"2026-12-23","evento":"uso_gemini","pedidos":17,"ok":5,"por_status":{"429":7,"503":5}}
 {"quando":"2026-12-23T19:57:20.371Z","data":"2026-12-23","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/","https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-energia-solar"],"resposta":""}
+{"quando":"2026-12-23T22:00:04.230Z","data":"2026-12-23","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-23T22:00:04.231Z","data":"2026-12-23","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
