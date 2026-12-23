@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-23-brasil-atinge-80-gw-em-energia-solar-mas",
+    "data": "2026-12-23",
+    "categoria": "energia-solar",
+    "titulo": "Brasil atinge 80 GW em energia solar, mas novas adições devem recuar em 2027",
+    "texto": "Segundo a ABSOLAR, a energia solar alcançou 80 GW de potência instalada operacional no Brasil, representando cerca de 28,8% da matriz elétrica. Apesar da marca, a entidade prevê retração de cerca de 34% nas novas instalações em 2027, estimando a adição de 6,9 GW ante 10,4 GW em 2026. A associação atribui o ritmo menor a fatores como o custo de capital elevado, impactos cambiais, aumento gradual do Fio B e dificuldades para conectar projetos à rede.",
+    "fontes": [
+      {
+        "nome": "Canal Solar",
+        "url": "https://canalsolar.com.br/brasil-80-gw-energia-solar/",
+        "data": "2026-12-22"
+      },
+      {
+        "nome": "jc",
+        "url": "https://jc.uol.com.br/jc-negocios/2026/12/22/energia-solar-atinge-80-gigawatts-no-brasil-mas-setor-deve-reduzir-investimentos-em-novos-parques-devido-ao-excesso-de.html",
+        "data": "2026-12-22"
+      }
+    ],
+    "foto": {
+      "id": 4824561,
+      "autor": "Solarimo",
+      "autorUrl": "https://pixabay.com/users/Solarimo-15097051/",
+      "pagina": "https://pixabay.com/photos/solar-solar-energy-solar-power-4824561/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-22-bc-reduz-projecao-de-crescimento-do-cred",
     "data": "2026-12-22",
     "categoria": "financeiro",
