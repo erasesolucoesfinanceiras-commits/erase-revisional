@@ -1,5 +1,34 @@
 [
   {
+    "slug": "seguro-prestamista-em-financiamentos-regras-de-cobertura-cancelamento-e-venda-ca",
+    "categoria": "consorcio-seguros",
+    "titulo": "Seguro prestamista em financiamentos: regras de cobertura, cancelamento e venda casada",
+    "resumo": "Proteção oferecida em contratos de crédito pode cobrir parcelas em caso de demissão, morte ou invalidez, mas adesão é facultativa e venda casada é proibida.",
+    "data": "2026-12-23",
+    "fontes": [
+      {
+        "nome": "Imprensa 24h",
+        "url": "https://imprensa24h.com.br/seguro-prestamista-opcional-pode-ser-cancelado-susep/",
+        "data": "2026-12-12"
+      },
+      {
+        "nome": "Exame",
+        "url": "https://exame.com/invest/minhas-financas/seguro-prestamista-paga-parcelas-apos-demissao-veja-as-regras-e-como-acionar/",
+        "data": "2026-12-20"
+      }
+    ],
+    "corpo": "<p>Ao formalizar um contrato de financiamento de veículos, empréstimo pessoal, consórcio ou cartão de crédito, os consumidores frequentemente se deparam com a oferta do <strong>seguro prestamista</strong>. Regulada pela Superintendência de Seguros Privados (Susep), essa modalidade tem a finalidade de amortizar ou quitar integralmente o saldo devedor de uma obrigação financeira caso ocorra algum dos eventos previstos na apólice, até o limite do capital segurado contratado.</p><p>Na estrutura dessa proteção, a instituição financeira credora figura como primeira beneficiária, recebendo a indenização diretamente da seguradora para amortização ou quitação da dívida. Caso haja saldo remanescente entre o capital segurado contratado e o montante devido, a diferença pode ser destinada a um segundo beneficiário, que é o próprio titular ou os herdeiros indicados no contrato.</p><h2>Coberturas ofertadas e acionamento por desemprego</h2><p>As garantias básicas mais frequentes no seguro prestamista abrangem situações de morte e invalidez. Contudo, as seguradoras também podem disponibilizar coberturas complementares para perda involuntária de renda ou desemprego sem justa causa, incapacidade física temporária e doenças graves. A inclusão dessas garantias depende do plano específico, visto que nem toda apólice abrange o desligamento do trabalho.</p><p>Nos contratos que possuem cobertura para desemprego involuntário, o benefício só é válido se a apólice tiver sido firmada antes da demissão sem justa causa. O alcance do suporte varia conforme as condições estabelecidas pela seguradora, podendo estipular a quitação de um número fechado de prestações ou estabelecer um teto de valor por parcela. Por exemplo, em um financiamento automotivo com prestações de R$ 1.500, um plano que preveja a cobertura total de seis parcelas quitará R$ 9 mil do débito; já se houver um limite contratual de R$ 1 mil por mês, a garantia cobrirá R$ 6 mil no mesmo período.</p><p>Para acionar o seguro após uma rescisão, é necessário cumprir os períodos de carência contratuais e apresentar a documentação exigida pela seguradora, como o Termo de Rescisão do Contrato de Trabalho. Após a entrega dos documentos, a seguradora tem prazo de até 30 dias para analisar o pedido e efetuar o pagamento das parcelas cobertas diretamente à instituição que concedeu o crédito.</p><h2>Facultatividade e proibição de venda casada</h2><p>A contratação do seguro prestamista é opcional para o consumidor. As instituições financeiras têm autorização para ofertar o produto comercialmente com o objetivo de compor o relacionamento, mas o Banco Central veda a imposição do seguro como condição obrigatória para liberar empréstimos ou financiamentos, o que configura a prática ilegal de venda casada.</p><p>A única exceção legal recai sobre o financiamento imobiliário, no qual existe uma cobertura securitária específica e obrigatória por lei para morte e invalidez permanente, regida por regras próprias e distinta dos seguros adicionais facultativos ofertados pelas instituições. No caso de financiamento de veículos e demais modalidades de crédito direto, o cliente possui total autonomia para recusar o seguro prestamista sem que isso impeça a liberação da operação.</p><h2>Regras para cancelamento e devolução de valores</h2><p>Caso o titular decida não manter a proteção, o cancelamento do seguro prestamista pode ser solicitado a qualquer momento ao longo da vigência da dívida. Sob as normas da Susep, o cancelamento confere ao segurado o direito à restituição do prêmio proporcional ao período que ainda não decorreu.</p><p>Da mesma forma, quando o devedor realiza a quitação antecipada do financiamento, o contrato de seguro correspondente é encerrado de forma automática após a devida comunicação formal à seguradora, gerando igualmente o estorno do valor proporcional remanescente da tarifa securitária já paga.</p><h2>O que observar na prática ao financiar</h2><p>Quem financia um veículo pode conferir na proposta e no contrato detalhado quais valores integram as prestações mensais. É recomendável verificar se o seguro prestamista foi embutido na operação e checar o impacto desse custo no Custo Efetivo Total (CET), que consolida juros, tributos e encargos. Havendo interesse na manutenção do serviço, cabe analisar previamente carências, limites de indenização e riscos excluídos para verificar se as coberturas atendem ao planejamento financeiro individual.</p>",
+    "foto_busca": "car loan agreement contract",
+    "tipo": "noticia",
+    "foto": {
+      "id": 4011416,
+      "autor": "geralt",
+      "autorUrl": "https://pixabay.com/users/geralt-9301/",
+      "pagina": "https://pixabay.com/photos/handshake-autokaufmann-automobile-4011416/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "slug": "mercado-e-banco-central-elevam-projecao-de-inflacao-para-2027-e-preveem-selic-al",
     "categoria": "economia",
     "titulo": "Mercado e Banco Central elevam projeção de inflação para 2027 e preveem Selic alta",
