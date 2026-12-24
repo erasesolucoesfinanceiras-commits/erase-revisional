@@ -55,8 +55,10 @@ const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'cont-'));
   // ---- faixa do Banco Central: conferência (consulta que funcionou) x alteração da série
   { const http = require('http'), d = tmp(), saida = path.join(d, 'bcb.json');
     const serie = (ultimo) => { const l = []; for (let a = 2000; a <= 2026; a++) for (let m = 1; m <= 12; m++) { if (a === 2000 && m < 6) continue; if (a === 2026 && m > ultimo) break; l.push({ data: `01/${String(m).padStart(2, '0')}/${a}`, valor: String(1.5 + ((a + m) % 10) / 20) }); } return l; };
-    let modo = 'ok', ultimo = 8; const srv = await new Promise((r) => { const s2 = http.createServer((q, s3) => { if (modo === 'falha') { s3.statusCode = 500; return s3.end('x'); } s3.setHeader('content-type', 'application/json'); s3.end(JSON.stringify(serie(ultimo))); }); s2.listen(0, () => r(s2)); });
-    const roda = () => new Promise((res) => require('child_process').spawn('node', ['scripts/update-bcb.js'], { cwd: ROOT, env: { ...process.env, BCB_URL: `http://localhost:${srv.address().port}/`, BCB_SAIDA: saida }, stdio: 'ignore' }).on('close', (c) => res(c === 0)));
+    let modo = 'ok', ultimo = 8; const srv = await new Promise((r) => { const s2 = http.createServer((q, s3) => { if (modo === 'falha') { s3.statusCode = 500; return s3.end('x'); }
+      if (modo === 'xml' && !q.url.includes('ultimos')) { s3.setHeader('content-type', 'application/xml'); return s3.end('<?xml version="1.0"?><erro>indisponivel</erro>'); } // caso real de 14/12 e 18/12/2026: HTTP 200 com XML
+      s3.setHeader('content-type', 'application/json'); s3.end(JSON.stringify(q.url.includes('ultimos') ? serie(ultimo).slice(-24) : serie(ultimo))); }); s2.listen(0, () => r(s2)); });
+    const roda = () => new Promise((res) => require('child_process').spawn('node', ['scripts/update-bcb.js'], { cwd: ROOT, env: { ...process.env, BCB_URL: `http://localhost:${srv.address().port}/`, BCB_URL_ULTIMOS: `http://localhost:${srv.address().port}/ultimos`, BCB_SAIDA: saida, BCB_ESPERA_ESCALA: '0.001' }, stdio: 'ignore' }).on('close', (c) => res(c === 0)));
     t('bcb: consulta que funciona grava conferido_em e atualizado_em', (await roda()) && JSON.parse(fs.readFileSync(saida, 'utf8')).conferido_em && JSON.parse(fs.readFileSync(saida, 'utf8')).atualizado_em);
     const j0 = JSON.parse(fs.readFileSync(saida, 'utf8')); j0.conferido_em = '2026-10-01'; j0.atualizado_em = '2026-09-15'; fs.writeFileSync(saida, JSON.stringify(j0));
     modo = 'falha'; const falhou = !(await roda()); const j1 = JSON.parse(fs.readFileSync(saida, 'utf8'));
@@ -65,6 +67,11 @@ const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'cont-'));
     t('bcb: série igual → conferido_em avança, atualizado_em (última alteração) fica', j2.conferido_em > '2026-10-01' && j2.atualizado_em === '2026-09-15', JSON.stringify([j2.conferido_em, j2.atualizado_em]));
     ultimo = 9; await roda(); const j3 = JSON.parse(fs.readFileSync(saida, 'utf8'));
     t('bcb: mês novo → atualizado_em avança para a data real da alteração', j3.atualizado_em > '2026-09-15' && j3.ultimo_mes === '2026-09', JSON.stringify([j3.atualizado_em, j3.ultimo_mes]));
+    modo = 'xml'; ultimo = 10; const okXml = await roda(); const j4 = JSON.parse(fs.readFileSync(saida, 'utf8'));
+    t('bcb: série completa em XML → reserva dos últimos 24 meses mescla o mês novo sem perder o histórico', okXml && j4.ultimo_mes === '2026-10' && j4.primeiro_mes === '2000-06' && Object.keys(j4.valores).length === Object.keys(j3.valores).length + 1, JSON.stringify([okXml, j4.primeiro_mes, j4.ultimo_mes]));
+    const d5 = tmp(), saida5 = path.join(d5, 'bcb.json');
+    const semSerie = await new Promise((res) => require('child_process').spawn('node', ['scripts/update-bcb.js'], { cwd: ROOT, env: { ...process.env, BCB_URL: `http://localhost:${srv.address().port}/`, BCB_URL_ULTIMOS: `http://localhost:${srv.address().port}/ultimos`, BCB_SAIDA: saida5, BCB_ESPERA_ESCALA: '0.001' }, stdio: 'ignore' }).on('close', (c) => res(c === 0)));
+    t('bcb: XML e nenhuma série gravada → falha (a reserva nunca grava série curta)', !semSerie && !fs.existsSync(saida5));
     srv.close(); }
 
   // ---- estatísticas por dia/critério e resumo semanal

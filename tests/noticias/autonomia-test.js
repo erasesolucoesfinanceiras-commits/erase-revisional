@@ -6,14 +6,17 @@ let ok = 0, bad = 0; const t = (n, c, x = '') => { c ? ok++ : bad++; console.log
 const servidor = (h) => new Promise((r) => { const s = http.createServer(h); s.listen(0, () => r(s)); });
 const rodar = (args, env, entrada) => new Promise((res) => { const p = spawn('node', args, { env: { ...process.env, ...env }, cwd: ROOT }); let o = ''; p.stdout.on('data', (d) => (o += d)); p.stderr.on('data', (d) => (o += d)); p.on('close', (code) => res({ code, o })); });
 const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'aut-'));
-const ultimaLinha = (f) => { const l = fs.readFileSync(f, 'utf8').trim().split('\n'); return JSON.parse(l[l.length - 1]); };
+// última linha que conta: o run.js grava "uso_gemini" (contagem de pedidos) depois do resultado, então essa linha é pulada
+const ultimaLinha = (f) => { const l = fs.readFileSync(f, 'utf8').trim().split('\n').map((x) => JSON.parse(x)).filter((x) => x.evento !== 'uso_gemini'); return l[l.length - 1]; };
 
 (async () => {
   // ---------- Gemini: lista de modelos, espera e repete, próximo modelo, exige pessoa
   const cenarios = {
     'lista + 429 por minuto: espera e repete no mesmo modelo': { seq: ['429min', 'ok'], esperaModelo: 'gemini-4.0-flash', chamadas: ['gemini-4.0-flash', 'gemini-4.0-flash'] },
     '429 da cota do dia: passa ao próximo modelo': { seq: ['429dia', 'ok'], esperaModelo: 'gemini-2.5-flash' },
-    '503 repetido: depois de 3 tentativas passa ao próximo': { seq: ['503', '503', '503', 'ok'], esperaModelo: 'gemini-2.5-flash' },
+    '503 repetido: depois de 2 tentativas passa ao próximo': { seq: ['503', '503', 'ok'], esperaModelo: 'gemini-2.5-flash', chamadas: ['gemini-4.0-flash', 'gemini-4.0-flash', 'gemini-2.5-flash'] },
+    '503 congestionado: a chamada seguinte já começa pelo modelo que respondeu': { seq: ['503', '503', 'ok', 'ok'], esperaModelo: 'gemini-2.5-flash', chamadas: ['gemini-4.0-flash', 'gemini-4.0-flash', 'gemini-2.5-flash', 'gemini-2.5-flash'],
+      codigo: "const g=require('./scripts/noticias/gemini');g.chamar({prompt:'x'}).then(()=>g.chamar({prompt:'y'})).then(r=>console.log('RES '+JSON.stringify(r)),e=>console.log('ERR '+JSON.stringify({humano:e.humano,causa:e.causa,msg:e.message})))" },
     '404 do modelo mais novo: passa ao próximo': { seq: ['404', 'ok'], esperaModelo: 'gemini-2.5-flash' },
     'chave inválida (401): exige pessoa, sem esperar': { seq: ['401'], humano: /chave do Gemini/ },
     'conta suspensa (403): exige pessoa': { seq: ['403susp'], humano: /negado|suspenso/ },
@@ -34,7 +37,7 @@ const ultimaLinha = (f) => { const l = fs.readFileSync(f, 'utf8').trim().split('
       if (m === '403susp') return resp(403, { error: { code: 403, status: 'PERMISSION_DENIED', message: 'Consumer has been suspended.' } });
       return resp(Number(m.replace(/\D/g, '')) || 500, { error: { message: 'x' } });
     });
-    const r = await rodar(['-e', "const g=require('./scripts/noticias/gemini');g.chamar({prompt:'x'}).then(r=>console.log('RES '+JSON.stringify(r)),e=>console.log('ERR '+JSON.stringify({humano:e.humano,causa:e.causa,msg:e.message})))"],
+    const r = await rodar(['-e', c.codigo || "const g=require('./scripts/noticias/gemini');g.chamar({prompt:'x'}).then(r=>console.log('RES '+JSON.stringify(r)),e=>console.log('ERR '+JSON.stringify({humano:e.humano,causa:e.causa,msg:e.message})))"],
       { GEMINI_API_KEY: 'k', GEMINI_BASE: `http://localhost:${srv.address().port}`, GEMINI_ESPERA_ESCALA: '0.001', GEMINI_INTERVALO_MS: '0', GEMINI_MODEL: '' });
     srv.close();
     const res = /RES (.*)/.exec(r.o), err = /ERR (.*)/.exec(r.o);
@@ -49,9 +52,13 @@ const ultimaLinha = (f) => { const l = fs.readFileSync(f, 'utf8').trim().split('
   // ---------- run.js: rodadas (sem fontes → nenhum tema publica)
   for (const [rodada, esperaCodigo, ultimo] of [['1', 0, 'rodada_falhou'], ['final', 1, 'diagnostico_final']]) {
     const d = tmp(); fs.cpSync(path.join(ROOT, 'data'), d, { recursive: true });
-    const r = await rodar(['scripts/noticias/run.js'], { DADOS_DIR: d, DATA: '2026-10-14', RODADA: rodada, GEMINI_API_KEY: 'k', FONTES_ESPERA_MS: '0', HTTPS_PROXY: 'http://127.0.0.1:9', https_proxy: 'http://127.0.0.1:9' });
-    const f = path.join(d, 'noticias-log.jsonl'), u = ultimaLinha(f);
+    // dia de teste DEPOIS do texto mais recente dos dados reais (com DATA no passado o robô acha "já existe artigo de hoje" e não tenta nada)
+    const maisNovo = [...JSON.parse(fs.readFileSync(path.join(d, 'articles.json'), 'utf8')), ...(fs.existsSync(path.join(d, 'notas.json')) ? [].concat(JSON.parse(fs.readFileSync(path.join(d, 'notas.json'), 'utf8'))) : [])].map((x) => x && x.data).filter((x) => /^\d{4}-\d{2}-\d{2}$/.test(x || '')).sort().at(-1) || '2026-10-11';
+    const diaTeste = new Date(Date.parse(maisNovo + 'T00:00:00Z') + 3 * 864e5).toISOString().slice(0, 10);
+    const r = await rodar(['scripts/noticias/run.js'], { DADOS_DIR: d, DATA: diaTeste, RODADA: rodada, GEMINI_API_KEY: 'k', FONTES_ESPERA_MS: '0', HTTPS_PROXY: 'http://127.0.0.1:9', https_proxy: 'http://127.0.0.1:9' });
+    const f = path.join(d, 'noticias-log.jsonl');
     const linhas = fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
+    const u = linhas.filter((x) => !['uso_gemini', 'revisao_guia'].includes(x.evento)).at(-1); // depois do resultado o run.js ainda revisa guias e conta os pedidos ao Gemini
     t(`run rodada ${rodada}: saída ${esperaCodigo}, última linha do log = ${ultimo}`, r.code === esperaCodigo && u.evento === ultimo, `code=${r.code} ${JSON.stringify(u).slice(0, 200)}`);
     t(`run rodada ${rodada}: tema_trocado registrado com motivo`, linhas.some((x) => x.evento === 'tema_trocado' && x.de && x.para && x.motivo));
     if (rodada === 'final') t('run final: causa em linguagem simples e etapas no diagnóstico', /Nenhuma saída automática/.test(u.causa) && u.etapas.length > 0 && u.precisa_de_humano === false);
@@ -61,7 +68,7 @@ const ultimaLinha = (f) => { const l = fs.readFileSync(f, 'utf8').trim().split('
   // ---------- verificação diária (GitHub, site e Cloudflare falsos)
   async function verificar(nome, { runs = [], siteTem = false, hookRestaura = false, dataArtigo = '2026-10-02', hoje = '2026-10-02', hook = true, guiaRevisadoHoje = false, versaoAntiga = false }) {
     const d = tmp(); fs.cpSync(path.join(ROOT, 'data'), d, { recursive: true });
-    const arts = JSON.parse(fs.readFileSync(path.join(d, 'articles.json'), 'utf8')); arts[0].data = dataArtigo; if (guiaRevisadoHoje) arts.forEach((a) => { a.data = dataArtigo; a.atualizado = hoje; }); fs.writeFileSync(path.join(d, 'articles.json'), JSON.stringify(arts));
+    const arts = JSON.parse(fs.readFileSync(path.join(d, 'articles.json'), 'utf8')); arts[0].data = dataArtigo; arts.slice(1).forEach((a) => { if (a.data > dataArtigo) a.data = '2026-09-01'; }); /* o 1º tem que ser o mais recente, mesmo com artigos reais mais novos */ if (guiaRevisadoHoje) arts.forEach((a) => { a.data = dataArtigo; a.atualizado = hoje; }); fs.writeFileSync(path.join(d, 'articles.json'), JSON.stringify(arts));
     const slug = arts[0].slug; const ev = { dispatch: 0, hook: 0 }; let site = siteTem; let runsAtuais = runs.slice();
     const gh = await servidor((q, s) => { s.setHeader('content-type', 'application/json');
       if (q.method === 'POST' && q.url.includes('/dispatches')) { ev.dispatch++; runsAtuais = [{ id: 9, status: 'completed', conclusion: 'success', created_at: new Date().toISOString() }]; s.statusCode = 204; return s.end(); }

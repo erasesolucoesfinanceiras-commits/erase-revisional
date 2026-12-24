@@ -29,6 +29,11 @@ const HORA = 3600_000;
   const a3 = await L.avisar({ ...base, nivel: 'ok', titulo: 'Resolvido', abertos, agora: ag + 6 * HORA });
   t('avisar: abre a Issue de estado, não reenvia, fecha ao resolver', a1 === 'abrir' && a2 === 'nada' && a3 === 'fechar' && env.length === 2 && cmds[0].slice(0, 2).join() === 'issue,create' && cmds.at(-1).slice(0, 3).join() === 'issue,close,7');
   let falhou = false; try { await L.avisar({ chave: 'k', nivel: 'erro', titulo: 't', abertos: new Map(), enviar: async () => { throw new Error('recusou'); }, exec: () => { cmds.push(['MUDOU']); return ''; } }); } catch { falhou = true; }
+  { const tit = 'Alerta: ' + L.chaveWorkflow('Atualizar série do Banco Central'); // caso real: Issues #4 e #5 ficaram abertas porque a vigia comparava com o nome com acento
+    const lido = L.lerAbertos(() => JSON.stringify([{ number: 5, title: tit, body: '<!--ultimo:1-->' }]));
+    t('chave de workflow com acento: a Issue gravada pelo falha.mjs é achada de novo pela vigia (✅ resolvido casa)', tit === 'Alerta: wf:Atualizar s_rie do Banco Central@main' && lido.has(L.chaveWorkflow('Atualizar série do Banco Central')), JSON.stringify([...lido.keys()]));
+    const vg = ler('scripts/alertas/vigia.mjs'), fl = ler('scripts/alertas/falha.mjs');
+    t('falha.mjs e vigia.mjs usam a MESMA função de chave (chaveWorkflow)', /chaveWorkflow\(w\.name\)/.test(vg) && /chaveWorkflow\(nome\)/.test(fl) && !/w\.name === m\[1\]/.test(vg)); }
   t('se o Telegram falhar, o estado NÃO muda', falhou && !cmds.some((c) => c[0] === 'MUDOU'));
 
   // ---- Telegram: só vale com ok:true e o token nunca vaza

@@ -3,7 +3,7 @@
 // e o "✅ resolvido" de tudo que voltou ao normal. Só LÊ (API do GitHub e GET em páginas públicas); nunca mexe em páginas ou artigos.
 // `node scripts/alertas/vigia.mjs --teste` manda 1 aviso de teste e sai.
 import { execFileSync } from "node:child_process";
-import { HORA, avisar, enviarTelegram, garantirRotulo, lerAbertos, limpar, montarMensagem, quemSouBot, resolver } from "./lib.mjs";
+import { HORA, avisar, chaveWorkflow, enviarTelegram, garantirRotulo, lerAbertos, limpar, montarMensagem, quemSouBot, resolver } from "./lib.mjs";
 
 const e = process.env, REPO = e.GITHUB_REPOSITORY;
 const link = `${e.GITHUB_SERVER_URL ?? "https://github.com"}/${REPO}/actions/runs/${e.GITHUB_RUN_ID ?? ""}`;
@@ -93,8 +93,8 @@ for (const [chave] of abertos) {   // "✅ resolvido": aviso aberto cuja verific
 // workflows que falharam (só main): resolvidos quando a última execução concluída do mesmo workflow na main passou
 const workflows = (() => { try { return JSON.parse(gh(["api", `repos/${REPO}/actions/workflows?per_page=100`])).workflows ?? []; } catch { return []; } })();
 for (const [chave] of abertos) {
-  const m = /^wf:(.+)@main$/.exec(chave); if (!m) continue;
-  const wf = workflows.find((w) => w.name === m[1]);
+  if (!/^wf:.+@main$/.test(chave)) continue;
+  const wf = workflows.find((w) => chaveWorkflow(w.name) === chave);   // mesma chave do falha.mjs (nome com acento vira "_")
   if (!wf) continue;
   try {
     const ultima = JSON.parse(gh(["api", `repos/${REPO}/actions/workflows/${wf.id}/runs?branch=main&status=completed&per_page=1`])).workflow_runs?.[0];

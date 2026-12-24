@@ -10,18 +10,38 @@ const path = require('path');
 const SERIE_SGS = Number(process.env.BCB_SERIE || 25471);
 const OUT = process.env.BCB_SAIDA || path.join(__dirname, '..', 'assets', 'data', 'bcb-veiculos.json'); // BCB_SAIDA/BCB_URL: só para testes
 const URL = process.env.BCB_URL || `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${SERIE_SGS}/dados?formato=json`;
+// Reserva: só os últimos 24 meses (resposta pequena), mesclados na série já gravada. Usada quando a série completa não vem.
+const URL_ULTIMOS = process.env.BCB_URL_ULTIMOS || `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${SERIE_SGS}/dados/ultimos/24?formato=json`;
+const ESCALA = Number(process.env.BCB_ESPERA_ESCALA ?? 1); // testes usam 0.001
+const ESPERAS_S = [5, 15, 30, 60, 90]; // ~3 min no total: o BC às vezes devolve uma página XML de erro (HTTP 200) por alguns minutos
 
-async function baixar() {
+/** Baixa e confere que veio JSON (em 14/12 e 18/12/2026 o BC respondeu XML com HTTP 200 nas 4 tentativas). */
+async function baixar(url, tentativas = ESPERAS_S.length + 1) {
   let erro;
-  for (let t = 1; t <= 4; t++) { // a API do BC às vezes falha de forma intermitente
+  for (let t = 1; t <= tentativas; t++) {
     try {
-      const res = await fetch(URL, { headers: { Accept: 'application/json' } });
+      const res = await fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(60_000) });
+      const texto = await res.text();
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.json();
-    } catch (e) { erro = e; console.error(`Tentativa ${t} falhou: ${e.message}`); await new Promise((r) => setTimeout(r, 3000 * t)); }
+      if (!/^\s*[[{]/.test(texto)) throw new Error(`o BC respondeu ${/^\s*</.test(texto) ? 'XML/HTML' : 'texto'} em vez de JSON (início: ${texto.replace(/\s+/g, ' ').slice(0, 120)})`);
+      return JSON.parse(texto);
+    } catch (e) {
+      erro = e; console.error(`Tentativa ${t} falhou: ${e.message}`);
+      if (t < tentativas) await new Promise((r) => setTimeout(r, ESPERAS_S[t - 1] * 1000 * ESCALA));
+    }
   }
-  throw new Error(`Não foi possível baixar ${URL}: ${erro && erro.message}`);
+  throw new Error(`Não foi possível baixar ${url}: ${erro && erro.message}`);
 }
+
+const paraValores = (linhas) => {
+  const valores = {};
+  for (const { data, valor } of linhas) {
+    const [, mm, aaaa] = String(data).split('/'); // dd/mm/aaaa
+    const v = parseFloat(String(valor).replace(',', '.'));
+    if (Number.isFinite(v)) valores[`${aaaa}-${mm}`] = v;
+  }
+  return valores;
+};
 
 const hojeBR = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 /** Se a série baixada é igual à gravada, mantém a data antiga (nada mudou); se mudou, é a data de hoje (Brasília). */
@@ -31,14 +51,20 @@ function dataDaAtualizacao(valores) {
 }
 
 (async () => {
-  const linhas = await baixar();
-  if (!Array.isArray(linhas) || !linhas.length) throw new Error('Série vazia');
-
-  const valores = {};
-  for (const { data, valor } of linhas) {
-    const [, mm, aaaa] = String(data).split('/'); // dd/mm/aaaa
-    const v = parseFloat(String(valor).replace(',', '.'));
-    if (Number.isFinite(v)) valores[`${aaaa}-${mm}`] = v;
+  let valores;
+  try {
+    const linhas = await baixar(URL);
+    if (!Array.isArray(linhas) || !linhas.length) throw new Error('Série vazia');
+    valores = paraValores(linhas);
+  } catch (e) {
+    // Reserva: últimos 24 meses por cima da série já gravada (o histórico antigo não muda).
+    let antigo; try { antigo = JSON.parse(fs.readFileSync(OUT, 'utf8')).valores; } catch { /* sem série gravada */ }
+    if (!antigo || Object.keys(antigo).length < 200) throw e;
+    console.error(`Série completa indisponível (${e.message}). Tentando a reserva: últimos 24 meses.`);
+    const linhas = await baixar(URL_ULTIMOS, 3);
+    if (!Array.isArray(linhas) || !linhas.length) throw new Error('Reserva (últimos 24 meses) veio vazia');
+    valores = { ...antigo, ...paraValores(linhas) };
+    console.log('Reserva usada: últimos 24 meses mesclados na série gravada.');
   }
   const meses = Object.keys(valores).sort();
   const ultimo = valores[meses[meses.length - 1]];

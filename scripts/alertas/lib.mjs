@@ -7,6 +7,8 @@ export const PROJETO = "Site revisional";
 export const ICONE = { erro: "🚨", atencao: "⚠️", ok: "✅" };
 export const HORA = 3600_000;
 export const ROTULO = "alerta-telegram";
+/** Chave do aviso de um workflow que falhou na main. Acento vira "_" (vai no título da Issue): falha.mjs e vigia.mjs têm que usar ESTA função, senão o "✅ resolvido" nunca casa. */
+export const chaveWorkflow = (nome) => `wf:${nome}@main`.replace(/[^A-Za-z0-9 ._@/:-]/g, "_").slice(0, 100);
 
 /** Tira de um texto livre segredos, e-mail, telefone, CPF/CNPJ e URL de banco. Links do GitHub e "execução 123" saem INTEIROS. */
 export function limpar(texto, segredos = []) {

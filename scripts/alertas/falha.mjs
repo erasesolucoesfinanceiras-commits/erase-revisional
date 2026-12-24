@@ -1,7 +1,7 @@
 // Roda quando um workflow termina com falha, cancelamento ou tempo esgotado (gatilho workflow_run). Só lê o que o GitHub informa.
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
-import { avisar, garantirRotulo, lerAbertos, limpar, motivoDoLog } from "./lib.mjs";
+import { avisar, chaveWorkflow, garantirRotulo, lerAbertos, limpar, motivoDoLog } from "./lib.mjs";
 import { WORKFLOWS, motivoPeloPasso } from "./workflows.mjs";
 
 const e = process.env;
@@ -28,7 +28,7 @@ const info = WORKFLOWS[nome] ?? { oQue: nome, retry: e.WF_EVENTO === "schedule" 
 const tent = Number(e.WF_TENTATIVA) > 1 ? ` (esta já é a tentativa ${Number(e.WF_TENTATIVA)})` : "";
 const link = new RegExp(`^https://github\\.com/${REPO}/actions/runs/\\d+$`).test(e.WF_URL ?? "") ? e.WF_URL : `https://github.com/${REPO}/actions`;
 const nivel = "erro";
-const chave = `wf:${nome}@main`.replace(/[^A-Za-z0-9 ._@/:-]/g, "_").slice(0, 100);
+const chave = chaveWorkflow(nome);
 
 garantirRotulo();
 const acao = await avisar({

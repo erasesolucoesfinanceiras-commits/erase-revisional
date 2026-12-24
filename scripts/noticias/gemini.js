@@ -2,17 +2,21 @@
 // Camada GRATUITA — não usar modelo pago. O nome do modelo NÃO é fixo: a cada execução consulta a lista da API e usa o flash
 // estável mais recente, depois os flash-lite, depois a lista de reserva abaixo. GEMINI_MODEL (Variables do Actions), se existir, é o 1º.
 // Escalonamento: 429 e erros temporários (5xx/rede) → espera e tenta de novo no mesmo modelo → passa ao próximo modelo.
+// 503/rede ("alta demanda"): só 2 tentativas; o modelo fica "congestionado" nesta execução e as próximas chamadas começam pelos outros
+// (em 14-21/12/2026 o 3.8-flash deu 85 respostas 503 e o tempo do job acabava esperando por ele).
 // Só vira "precisa de humano" (erro.humano) o que nenhuma espera resolve: chave inválida, conta suspensa, plano encerrado.
 const RESERVA = ['gemini-3.8-flash', 'gemini-3-flash-preview', 'gemini-3.1-flash-lite'];
 const BASE = process.env.GEMINI_BASE || 'https://generativelanguage.googleapis.com/v1beta';
 const INTERVALO_MS = Number(process.env.GEMINI_INTERVALO_MS ?? 7000); // camada gratuita ≈ 10 pedidos/min
 const ESCALA = Number(process.env.GEMINI_ESPERA_ESCALA ?? 1); // multiplica todas as esperas (testes usam 0.001)
 const ESPERA_ERRO_MS = Number(process.env.GEMINI_ESPERA_ERRO_MS ?? 10000);
-const TENTATIVAS = 3; // por modelo
+const TENTATIVAS = 3; // por modelo (429)
+const TENTATIVAS_5XX = 2; // por modelo (503, rede, resposta vazia): o próximo modelo costuma responder antes
 const uso = { pedidos: 0, ok: 0, por_status: {} }; // desta execução: alimenta o evento "uso_gemini" do log
 let ultima = 0, aoRegistrar = () => {}, prazoFn = () => Infinity;
 const dorme = (ms) => new Promise((r) => setTimeout(r, ms * ESCALA));
 const indisponiveis = new Set(); // modelos sem cota do dia/encerrados nesta execução
+const congestionados = new Set(); // modelos que deram 503 seguidos: vão para o fim da fila nesta execução (voltam se responderem)
 
 /** `fn(evento, dados)`: o run.js grava no log cada espera, nova tentativa e troca de modelo. `fnPrazo()`: instante limite do job. */
 const definirLog = (fn) => { aoRegistrar = fn; };
@@ -89,11 +93,12 @@ async function chamar({ prompt, sistema, busca = false, temperatura = 0.5, image
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new ErroGemini('GEMINI_API_KEY ausente', { humano: true, causa: 'O secret GEMINI_API_KEY não está configurado no GitHub.', acao: 'Criar o secret GEMINI_API_KEY em Settings > Secrets and variables > Actions.' });
   const falhas = []; let semCotaDoPlano = 0, tentados = 0;
-  for (const m of (await modelos(key)).filter((x) => !indisponiveis.has(x))) {
+  const fila = (await modelos(key)).filter((x) => !indisponiveis.has(x));
+  for (const m of [...fila.filter((x) => !congestionados.has(x)), ...fila.filter((x) => congestionados.has(x))]) {
     tentados++;
     for (let t = 1; t <= TENTATIVAS; t++) {
       if (Date.now() > prazoFn()) throw new ErroGemini('tempo do job esgotado esperando o Gemini');
-      try { return { texto: await umaChamada(m, key, { prompt, sistema, busca, temperatura, imagem }), modelo: m }; }
+      try { const texto = await umaChamada(m, key, { prompt, sistema, busca, temperatura, imagem }); congestionados.delete(m); return { texto, modelo: m }; }
       catch (e) {
         falhas.push(`${m}: ${e.message.slice(0, 120)}`); console.error(`Gemini ${m}, tentativa ${t}: ${e.message.slice(0, 160)}`);
         const h = exigeHumano(e);
@@ -107,7 +112,7 @@ async function chamar({ prompt, sistema, busca = false, temperatura = 0.5, image
         }
         if (e.status === 404 || e.status === 400 || e.status === 403) { indisponiveis.add(m); aoRegistrar('gemini', { modelo: m, status: e.status, acao: 'proximo_modelo', motivo: 'modelo indisponível ou recusado' }); break; }
         // 5xx, rede, resposta vazia: espera crescente e repete; esgotou, vai ao próximo modelo
-        if (t === TENTATIVAS) { aoRegistrar('gemini', { modelo: m, status: e.status || 'rede', acao: 'proximo_modelo', motivo: 'erro temporário persistiu' }); break; }
+        if (t >= TENTATIVAS_5XX) { congestionados.add(m); aoRegistrar('gemini', { modelo: m, status: e.status || 'rede', acao: 'proximo_modelo', motivo: 'erro temporário persistiu (modelo vai para o fim da fila nesta execução)' }); break; }
         const ms = ESPERA_ERRO_MS * t * (t === 1 ? 1 : 2); aoRegistrar('gemini', { modelo: m, status: e.status || 'rede', acao: 'espera_e_repete', espera_s: Math.round(ms / 1000) }); await dorme(ms);
       }
     }
