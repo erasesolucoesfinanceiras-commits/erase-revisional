@@ -71,6 +71,8 @@ export const ehCredencial = (codigo, msg) =>
   /^(401|403)$/.test(String(codigo)) ||
   /\b(token|chave|api[- ]?key|expir\w*|revog\w*|revoked|unauthori[sz]ed|invalid_grant|oauth|credencia\w*|recusad\w*|forbidden|permission denied)\b/i.test(String(msg ?? ""));
 
+export const PORTEIRO = "https://porteiro-avisos.milvezesmaior.workers.dev";
+const FETCH_ORIGINAL = globalThis.fetch;
 const api = async (token, metodo, corpo) => {
   let r;
   try {
@@ -87,7 +89,12 @@ const api = async (token, metodo, corpo) => {
 export async function enviarTelegram(texto, { token = process.env.ALERTA_TELEGRAM_TOKEN, chat = process.env.ALERTA_TELEGRAM_CHAT_ID } = {}) {
   token = String(token ?? "").trim(); chat = String(chat ?? "").trim();   // espaço ou quebra de linha colados no segredo não podem quebrar o envio
   if (!token || !chat) throw new Error("Faltam os segredos ALERTA_TELEGRAM_TOKEN e ALERTA_TELEGRAM_CHAT_ID.");
-  return api(token, "sendMessage", { chat_id: chat, text: String(texto).replaceAll(token, "[oculto]").replaceAll(chat, "[oculto]").slice(0, 3500), disable_web_page_preview: true });
+  const corpo = { chat_id: chat, text: String(texto).replaceAll(token, "[oculto]").replaceAll(chat, "[oculto]").slice(0, 3500), disable_web_page_preview: true };
+  // 1º pelo PORTEIRO DOS AVISOS (simplifica e manda ao chat do Edmilson, pedido de 24/12); se ele falhar, vai direto ao Telegram (nenhum aviso se perde).
+  if (process.env.TELEGRAM_PORTEIRO !== "off" && globalThis.fetch === FETCH_ORIGINAL) {   // fetch trocado (teste) vai direto
+    try { const r = await fetch(`${PORTEIRO}/bot${token}/sendMessage`, { method: "POST", headers: { "content-type": "application/json" }, signal: AbortSignal.timeout(10_000), body: JSON.stringify(corpo) }); const j = await r.json().catch(() => ({})); if (r.ok && j?.ok === true) return j.result; } catch { /* vai direto */ }
+  }
+  return api(token, "sendMessage", corpo);
 }
 
 /** Quem é o bot dos segredos (nome e @usuário não são segredo). */
