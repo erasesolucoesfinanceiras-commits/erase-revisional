@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-24-ipca-15-sobe-0-67-em-dezembro-e-encerra",
+    "data": "2026-12-24",
+    "categoria": "economia",
+    "titulo": "IPCA-15 sobe 0,67% em dezembro e encerra 2026 em 5,08%",
+    "texto": "O IPCA-15 avançou 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%, informou o Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado anual superou o teto da meta de inflação de 3%, que possui intervalo de tolerância de 1,5 ponto percentual. Com a inflação mais pressionada, as taxas de juros no mercado financeiro podem permanecer elevadas por mais tempo, o que tende a restringir a redução dos encargos em novos financiamentos de veículos e linhas de crédito.",
+    "fontes": [
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/",
+        "data": "2026-12-23"
+      },
+      {
+        "nome": "CBN",
+        "url": "https://cbn.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-fecha-2026-em-508percent-e-fica-acima-do-teto-da-meta.ghtml",
+        "data": "2026-12-23"
+      }
+    ],
+    "foto": {
+      "id": 1274307,
+      "autor": "sabinevanerp",
+      "autorUrl": "https://pixabay.com/users/sabinevanerp-2145163/",
+      "pagina": "https://pixabay.com/photos/receipt-money-groceries-currencies-1274307/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-23-brasil-atinge-80-gw-em-energia-solar-mas",
     "data": "2026-12-23",
     "categoria": "energia-solar",
