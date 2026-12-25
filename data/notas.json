@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-25-empresas-enfrentam-projecao-de-pib-menor",
+    "data": "2026-12-25",
+    "categoria": "empresas-mei",
+    "titulo": "Empresas enfrentam projeção de PIB menor e pressão sobre lucros em 2027",
+    "texto": "O Banco Central reduziu a projeção de crescimento do PIB de 2027 de 1,4% para 0,7% e elevou a estimativa da inflação para 5,1%. Em meio ao crédito caro e ao menor consumo, pesquisa do Bank of America revela que 93% dos gestores consultados preveem revisão para baixo no lucro das empresas brasileiras, ante 67% em novembro.",
+    "fontes": [
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos/",
+        "data": "2026-12-25"
+      },
+      {
+        "nome": "brasilemfolhas.com.br",
+        "url": "https://brasilemfolhas.com.br/2026/12/empresas-brasileiras-preveem-queda-de-demanda-e-custos-altos-em-2027/",
+        "data": "2026-12-24"
+      }
+    ],
+    "foto": {
+      "id": 2722098,
+      "autor": "nattanan23",
+      "autorUrl": "https://pixabay.com/users/nattanan23-6312362/",
+      "pagina": "https://pixabay.com/photos/hand-type-keyboard-money-finance-2722098/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-24-ipca-15-sobe-0-67-em-dezembro-e-encerra",
     "data": "2026-12-24",
     "categoria": "economia",
