@@ -965,5 +965,16 @@
     "fontes": 1
    }
   }
+ },
+ "2026-12-26": {
+  "nota": {
+   "aprovados": 0,
+   "reprovados": 1,
+   "sem_novidade": 0,
+   "criterios": {
+    "fatos": 1,
+    "contexto_numeros": 1
+   }
+  }
  }
 }
