@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-26-cmn-regulamenta-abatimento-de-perdas-por",
+    "data": "2026-12-26",
+    "categoria": "financeiro",
+    "titulo": "CMN regulamenta abatimento de perdas por inadimplência em impostos de bancos",
+    "texto": "O CMN regulamentou a regra da Lei 15.588/2026, permitindo aos bancos usar perdas com créditos inadimplidos para compensar tributos federais. Enquanto instituições beneficiadas defendem que a medida alivia a pressão sobre o capital e pode ampliar o crédito, bancos com menores ganhos apontam preocupações concorrenciais e regulatórias.",
+    "fontes": [
+      {
+        "nome": "O GLOBO",
+        "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/cmn-regulamenta-medida-que-beneficia-bb-bradesco-e-outros-bancos-com-creditos-tributarios-gerados-por-inadimplencia.ghtml",
+        "data": "2026-12-23"
+      },
+      {
+        "nome": "Valor Econômico",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/24/o-que-muda-com-a-nova-regra-de-ativos-diferidos-dos-bancos.ghtml",
+        "data": "2026-12-24"
+      }
+    ],
+    "foto": {
+      "id": 3046424,
+      "autor": "RoonzNL",
+      "autorUrl": "https://pixabay.com/users/RoonzNL-17511/",
+      "pagina": "https://pixabay.com/photos/car-vehicle-motor-transport-3046424/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-25-empresas-enfrentam-projecao-de-pib-menor",
     "data": "2026-12-25",
     "categoria": "empresas-mei",
