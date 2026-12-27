@@ -977,5 +977,24 @@
     "neutralidade/dois_lados": 1
    }
   }
+ },
+ "2026-12-27": {
+  "artigo": {
+   "aprovados": 1,
+   "reprovados": 5,
+   "sem_novidade": 5,
+   "criterios": {
+    "neutro": 2,
+    "fatos": 5
+   }
+  },
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 2,
+   "sem_novidade": 0,
+   "criterios": {
+    "fontes": 2
+   }
+  }
  }
 }

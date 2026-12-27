@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-27-itau-entra-no-minha-casa-minha-vida-para",
+    "data": "2026-12-27",
+    "categoria": "imoveis",
+    "titulo": "Itaú entra no Minha Casa, Minha Vida para novos públicos",
+    "texto": "O banco Itaú passou a oferecer financiamento imobiliário pelo programa Minha Casa, Minha Vida, inicialmente para famílias da Faixa 3 e clientes do Pró-Cotista.",
+    "fontes": [
+      {
+        "nome": "Senado Federal",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+        "data": "2026-12-27"
+      },
+      {
+        "nome": "Agência GBC",
+        "url": "https://agenciagbc.com/2026/12/27/minha-casa-minha-vida-pelo-itau-veja-quem-pode-financiar-um-imovel/",
+        "data": "2026-12-27"
+      }
+    ],
+    "foto": {
+      "id": 5242150,
+      "autor": "Tumisu",
+      "autorUrl": "https://pixabay.com/users/Tumisu-148124/",
+      "pagina": "https://pixabay.com/photos/give-key-receive-hand-keys-5242150/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-26-cmn-regulamenta-abatimento-de-perdas-por",
     "data": "2026-12-26",
     "categoria": "financeiro",
