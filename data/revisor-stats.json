@@ -1004,5 +1004,23 @@
    "sem_novidade": 0,
    "criterios": {}
   }
+ },
+ "2026-12-29": {
+  "artigo": {
+   "aprovados": 1,
+   "reprovados": 1,
+   "sem_novidade": 1,
+   "criterios": {
+    "sem_generico": 1,
+    "original": 1,
+    "fatos": 1
+   }
+  },
+  "nota": {
+   "aprovados": 1,
+   "reprovados": 0,
+   "sem_novidade": 4,
+   "criterios": {}
+  }
  }
 }

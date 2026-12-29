@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-29-bc-cria-regras-para-emprestimo-no-pix-co",
+    "data": "2026-12-29",
+    "categoria": "credito-pessoal",
+    "titulo": "BC cria regras para empréstimo no Pix com exigência de autorização prévia",
+    "texto": "O Banco Central divulgou normas que exigem autorização prévia dos clientes para o recebimento de ofertas de crédito durante transações pelo Pix, com início obrigatório em 1º de julho de 2027. Após a autorização, as instituições deverão aguardar ao menos 24 horas para enviar propostas e terão de detalhar parcelas e o Custo Efetivo Total em uma área específica do aplicativo.",
+    "fontes": [
+      {
+        "nome": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/economia/pix-tera-novas-regras-veja-o-que-muda-para-emprestimos-e-pagamentos/",
+        "data": "2026-12-29"
+      },
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+        "data": "2026-12-28"
+      }
+    ],
+    "foto": {
+      "id": 3536348,
+      "autor": "vjkombajn",
+      "autorUrl": "https://pixabay.com/users/vjkombajn-764634/",
+      "pagina": "https://pixabay.com/photos/credit-card-card-czech-republic-3536348/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-28-focus-eleva-projecao-de-inflacao-para-5",
     "data": "2026-12-28",
     "categoria": "economia",
