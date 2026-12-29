@@ -4205,3 +4205,5 @@
 {"quando":"2026-12-28T21:24:53.112Z","data":"2026-12-28","evento":"indexnow","resultado":"enviado","status":200,"enviadas":3,"ainda_pendentes":0,"urls":["https://revisional.eraseconsulta.com.br/radar","https://revisional.eraseconsulta.com.br/categoria-economia","https://revisional.eraseconsulta.com.br/"],"resposta":""}
 {"quando":"2026-12-28T23:34:27.766Z","data":"2026-12-28","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
 {"quando":"2026-12-28T23:34:27.766Z","data":"2026-12-28","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
+{"quando":"2026-12-29T01:10:14.913Z","data":"2026-12-28","evento":"revisao_guia","resultado":"sem_fontes","slug":"por-que-motos-pagam-juros-mais-altos-que-carros","motivo":"só 0 fonte(s) oficial(is) legível(is)"}
+{"quando":"2026-12-29T01:10:14.913Z","data":"2026-12-28","evento":"uso_gemini","pedidos":0,"ok":0,"por_status":{}}
