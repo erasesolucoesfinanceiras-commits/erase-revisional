@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-30-inadimplencia-e-endividamento-das-famili",
+    "data": "2026-12-30",
+    "categoria": "credito-pessoal",
+    "titulo": "Inadimplência e endividamento das famílias atingem recorde, aponta Banco Central",
+    "texto": "Dados do Banco Central apontam que a taxa média de inadimplência no crédito chegou a 5,2% em novembro, com atrasos de pessoas físicas atingindo a marca de 6,3%. No mesmo intervalo, as concessões no cartão de crédito rotativo somaram R$ 425 bilhões no acumulado do ano, superando todo o ano anterior, enquanto o endividamento das famílias alcançou o patamar recorde de 50,1% da renda anual em outubro de 2026.",
+    "fontes": [
+      {
+        "nome": "Notícias R7",
+        "url": "https://noticias.r7.com/economia/inadimplencia-recorde-deixa-os-juros-cada-vez-mais-caros-diz-economista-29122026/",
+        "data": "2026-12-29"
+      },
+      {
+        "nome": "G1 Economia",
+        "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+        "data": "2026-12-28"
+      }
+    ],
+    "foto": {
+      "id": 7001455,
+      "autor": "OleksandrPidvalnyi",
+      "autorUrl": "https://pixabay.com/users/OleksandrPidvalnyi-4638469/",
+      "pagina": "https://pixabay.com/photos/credit-card-debit-card-card-7001455/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-29-bc-cria-regras-para-emprestimo-no-pix-co",
     "data": "2026-12-29",
     "categoria": "credito-pessoal",
