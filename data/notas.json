@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-31-carros-montados-no-brasil-terao-novo-imp",
+    "data": "2026-12-31",
+    "categoria": "mercado",
+    "titulo": "Carros montados no Brasil terão novo imposto em 2027",
+    "texto": "A partir de 1º de janeiro de 2027, carros híbridos e elétricos montados no país em kits SKD e CKD passam a pagar Imposto de Importação de 35%, conforme ajuste tributário divulgado para estimular a produção nacional.",
+    "fontes": [
+      {
+        "nome": "G1 Carros",
+        "url": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
+        "data": "2026-12-31"
+      },
+      {
+        "nome": "Autoesporte",
+        "url": "https://autoesporte.globo.com/setor-automotivo/industria-automotiva/noticia/2026/12/carros-eletricos-hibridos-montados-brasil-pagar-mais-imposto-2027.ghtml",
+        "data": "2026-12-30"
+      }
+    ],
+    "foto": {
+      "id": 2855240,
+      "autor": "Damien911_",
+      "autorUrl": "https://pixabay.com/users/Damien911_-3429766/",
+      "pagina": "https://pixabay.com/photos/mclaren-p1-v8-paris-france-car-2855240/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-30-inadimplencia-e-endividamento-das-famili",
     "data": "2026-12-30",
     "categoria": "credito-pessoal",
