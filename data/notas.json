@@ -1,5 +1,31 @@
 [
   {
+    "id": "2027-01-01-cmn-reduz-juros-do-minha-casa-minha-vida",
+    "data": "2027-01-01",
+    "categoria": "imoveis",
+    "titulo": "CMN reduz juros do Minha Casa, Minha Vida pelo Fundo Social",
+    "texto": "O Conselho Monetário Nacional (CMN) aprovou a redução dos juros para contratos do Minha Casa, Minha Vida com recursos do Fundo Social. A mudança atende famílias da Faixa 3 com renda de R$ 5.000,01 a R$ 7.600, reduzindo as taxas para 7% ao ano para cotistas do FGTS e 7,50% para não cotistas, o que diminui o custo do crédito e amplia a capacidade de financiamento.",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+        "data": "2026-12-31"
+      },
+      {
+        "nome": "InfoMoney",
+        "url": "https://www.infomoney.com.br/economia/cmn-reduz-juros-do-minha-casa-minha-vida-para-familias-da-faixa-3/",
+        "data": "2026-12-30"
+      }
+    ],
+    "foto": {
+      "id": 4516176,
+      "autor": "Schluesseldienst",
+      "autorUrl": "https://pixabay.com/users/Schluesseldienst-13794927/",
+      "pagina": "https://pixabay.com/photos/house-key-property-privacy-policy-4516176/",
+      "fonte": "Pixabay"
+    }
+  },
+  {
     "id": "2026-12-31-carros-montados-no-brasil-terao-novo-imp",
     "data": "2026-12-31",
     "categoria": "mercado",
