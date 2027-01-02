@@ -1,5 +1,24 @@
 [
   {
+    "id": "2027-01-02-nova-regra-da-poupanca-muda-credito-imob",
+    "data": "2027-01-02",
+    "categoria": "imoveis",
+    "titulo": "Nova regra da poupança muda crédito imobiliário",
+    "texto": "Entrou em vigor um novo modelo do Conselho Monetário Nacional para contabilizar os recursos da poupança no crédito imobiliário. Segundo o Banco Central, a mudança pode injetar R$ 111 bilhões no setor no primeiro ano.",
+    "fontes": [
+      {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+        "data": "2027-01-02"
+      },
+      {
+        "nome": "Primeira Página",
+        "url": "https://primeirapagina.com.br/economia/novas-regras-do-credito-imobiliario-entram-em-vigor-e-podem-ampliar-financiamentos-em-2027/",
+        "data": "2027-01-02"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-cmn-reduz-juros-do-minha-casa-minha-vida",
     "data": "2027-01-01",
     "categoria": "imoveis",
